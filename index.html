@@ -113,6 +113,16 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
  .detail{grid-template-columns:38px 1fr;gap:15px}
 }
 
+
+.partner-strip{background:#eeede7;border-top:1px solid #dedcd4;padding:54px 7%}
+.partner-inner{width:min(1160px,100%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.partner-label{font:9px 'DM Mono';letter-spacing:.17em;color:#85857c}
+.partner-inner h2{font:600 36px 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em;margin:10px 0 4px;color:var(--ink)}
+.partner-inner p{font:11px 'Manrope',sans-serif;color:#77796f;margin:0;line-height:1.8}
+.partner-button{display:inline-flex;align-items:center;gap:34px;padding:17px 20px;background:#242722;color:#f8f7f3;text-decoration:none;font:600 9px 'Manrope',sans-serif;letter-spacing:.13em;border:1px solid #242722;transition:background .2s,color .2s,transform .2s}
+.partner-button span{font-size:16px;font-weight:400}
+.partner-button:hover{background:transparent;color:#242722;transform:translateY(-2px)}
+@media(max-width:650px){.partner-strip{padding:38px 6%}.partner-inner{align-items:flex-start;flex-direction:column}.partner-inner h2{font-size:32px}}
 </style></head><body class="splash-open">
 <section class="splash" id="splash" aria-label="Welcome to Msource">
   <div class="splash-top"><span class="splash-brand">M. / MSOURCE</span></div>
@@ -168,6 +178,12 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
 </div>
 <p class="note">Achievements shown here are individual results recorded in the SJIIS history archive. Team awards are not included.</p>
 </section><section class="section wrap" id="about"><div class="about"><div><div class="kicker">06 / ABOUT MSOURCE</div><h2 class="heading">Made by scholars.<br><span class="serif">For scholars.</span></h2></div><div><p>Msource is an independent World Scholar’s Cup resource studio and a resource partner to the SJIIS WSC Team. It brings together event explainers, study resources and practical guidance to help scholars prepare with more clarity.</p><p><b>Project credits</b><br>Daniel — site development, administration and event-guide review.<br>Nathanael & Jaden — resource drafting and design direction.</p></div></div></section></main>
+<section class="partner-strip" aria-label="Msource partner website">
+  <div class="partner-inner">
+    <div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div>
+    <a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noreferrer">VISIT PARTNER WEBSITE <span>↗</span></a>
+  </div>
+</section>
 <footer class="foot"><span>MSOURCE</span><span>STUDY HARD. STUDY WITH M.</span><span>© 2026</span></footer>
 <script>
 const splash=document.querySelector('#splash');
