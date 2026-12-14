@@ -65,7 +65,7 @@ function render(){
   const tags=document.createElement('div');tags.className='tags';tags.textContent=it[6];
   el.append(meta,h,p,tags);
   if(it[5]){const a=document.createElement('a');a.href=it[5];a.target='_blank';a.rel='noreferrer';a.textContent=it[4]+' ↗';el.append(a)}
-  else{const pending=document.createElement('div');pending.className='pending';pending.textContent=it[3]==='REFERENCE ONLY'?'Current rubric to be checked':'Guide / collection in development';el.append(pending)}
+  else{const pending=document.createElement('div');pending.className='pending';pending.textContent=it[3]==='REFERENCE ONLY'?'Current rubric to be checked':'No link listed in plan';el.append(pending)}
   cards.append(el);
  });
  document.querySelector('#noresults').hidden=count!==0;
