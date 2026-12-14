@@ -28,22 +28,22 @@
 .foot{background:var(--paper);padding:22px 6%;display:flex;justify-content:space-between;color:#777970;border-top:1px solid var(--line)}.noresults{color:#777;padding:20px 0}
 @media(max-width:760px){.people{grid-template-columns:1fr}.head{position:relative;flex-wrap:wrap;gap:12px;padding:15px 6%}.nav{order:3;width:100%;gap:18px;flex-wrap:wrap}.nav a{font-size:11px}.hero{grid-template-columns:1fr;padding:58px 0;gap:28px;min-height:0}.mascot{min-height:150px;border-left:0;border-top:1px solid var(--line)}.mascot strong{font-size:90px}.card{grid-template-columns:1fr auto;grid-template-areas:"meta meta" "title title" "desc desc" "tags tags" "link link";row-gap:7px;padding:18px 2px}.meta{flex-direction:row;flex-wrap:wrap;align-items:center}.card a,.card .pending{margin-top:7px}.section{padding:62px 0}.about{grid-template-columns:1fr}.foot{flex-wrap:wrap;gap:12px}.toolbar{align-items:stretch}.search{width:100%}}
 /* Opening screen */
-.splash{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:auto 1fr auto;background:#f2f0e9;color:#20211f;padding:30px clamp(22px,6vw,88px) 24px;overflow:hidden;transition:opacity .65s ease,visibility .65s ease}
+.splash{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:auto 1fr auto;background:#f2f0e9;color:#20211f;padding:clamp(30px,5vh,58px) clamp(28px,8vw,124px) clamp(24px,4vh,42px);overflow:hidden;transition:opacity .65s ease,visibility .65s ease}
 .splash:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.95%,rgba(32,33,31,.055) 50%,transparent 50.05%),linear-gradient(rgba(32,33,31,.045) 1px,transparent 1px);background-size:100% 100%,100% 88px;pointer-events:none}
 .splash.is-gone{opacity:0;visibility:hidden;pointer-events:none}
 .splash-top,.splash-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:18px}
 .splash-brand{font:500 13px 'DM Mono';letter-spacing:.16em}.splash-index{font:10px 'DM Mono';letter-spacing:.1em;color:#77766e}
-.splash-main{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:38px 0}
+.splash-main{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:7vh 0;gap:clamp(34px,6vh,76px)}
 .splash-kicker{font:10px 'DM Mono';letter-spacing:.16em;color:var(--accent);margin-bottom:clamp(20px,4vh,42px)}
 .splash-title{font:500 clamp(64px,12.5vw,176px)/.82 'Newsreader',Georgia,serif;letter-spacing:-.065em;margin:0;max-width:1100px}
 .splash-title em{font-weight:500;color:var(--accent)}
-.founders-sign{display:inline-block;margin-top:clamp(25px,5vh,54px);padding:12px 16px;border:1px solid #bdb9ae;color:#5f6059;font:10px 'DM Mono';letter-spacing:.12em;transform:rotate(-1deg);background:rgba(255,255,255,.22);box-shadow:3px 3px 0 rgba(32,33,31,.07)}.splash-sub{font:11px 'DM Mono';letter-spacing:.1em;color:#77766e;margin-top:clamp(25px,5vh,54px)}
-.splash-enter{display:inline-flex;align-items:center;gap:34px;background:#20211f;color:#f7f6f2;border:1px solid #20211f;padding:17px 20px;font:600 11px 'DM Sans';letter-spacing:.1em;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.founders-sign{display:inline-block;margin-top:0;padding:15px 20px;border:1px solid #bdb9ae;color:#5f6059;font:10px 'DM Mono';letter-spacing:.12em;transform:rotate(-1deg);background:rgba(255,255,255,.22);box-shadow:3px 3px 0 rgba(32,33,31,.07)}.splash-sub{font:11px 'DM Mono';letter-spacing:.1em;color:#77766e;margin-top:clamp(25px,5vh,54px)}
+.splash-enter{display:inline-flex;align-items:center;gap:46px;background:#20211f;color:#f7f6f2;border:1px solid #20211f;padding:19px 23px;font:600 11px 'DM Sans';letter-spacing:.1em;cursor:pointer;transition:background .2s,color .2s,transform .2s}
 .splash-enter:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
 .splash-enter span{font-size:17px;font-weight:400}
 .splash-bottom{font:9px 'DM Mono';letter-spacing:.1em;color:#77766e;border-top:1px solid #d5d2c9;padding-top:15px}
 body.splash-open{overflow:hidden}
-@media(max-width:650px){.splash{padding:22px 22px 18px}.splash-title{font-size:clamp(58px,15vw,100px)}.splash-bottom{font-size:8px}.splash-index{display:none}.splash-enter{padding:15px 16px}}
+@media(max-width:650px){.splash{padding:28px 24px 22px}.splash-main{padding:5vh 0;gap:clamp(30px,5vh,52px)}.splash-title{font-size:clamp(58px,15vw,100px);line-height:.98}.founders-sign{padding:12px 13px;font-size:9px;letter-spacing:.08em}.splash-bottom{font-size:8px}.splash-index{display:none}.splash-enter{padding:15px 16px}}
 @media(prefers-reduced-motion:reduce){.splash{transition:none}.splash-enter{transition:none}}
 </style></head><body class="splash-open">
 <section class="splash" id="splash" aria-label="Welcome to Msource">
