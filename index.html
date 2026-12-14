@@ -1,6 +1,4 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090909"><meta name="description" content="Msource is an independent World Scholar's Cup resource studio."><title>Msource | Study hard. Study with M.</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f7f3"><meta name="description" content="Msource is an independent World Scholar's Cup resource studio."><title>Study hard. Study with M. | Msource</title><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
 :root{--paper:#f7f6f2;--ink:#20211f;--muted:#74766f;--line:#d9d8d1;--accent:#7d3028}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Manrope',Arial,sans-serif;-webkit-font-smoothing:antialiased}.wrap{width:min(1120px,88%);margin:auto}
 .head{position:sticky;top:0;z-index:5;background:rgba(247,246,242,.96);color:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 6%;min-height:68px;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
@@ -132,9 +130,10 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
 .filter{border-radius:2px}
 .result-count{font:9px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:#85857c;margin:20px 0 8px}
 .cards:empty{border-top:0}
-</style></head><body class="splash-open">
-<a class="skip-link" href="#main-content">Skip to content</a>
-<section class="splash" id="splash" aria-label="Welcome to Msource">
+
+.page-intro{padding:76px 0 30px}.page-intro h1{font:500 clamp(56px,7vw,88px)/.95 'Cormorant Garamond',Georgia,serif;letter-spacing:-.05em;margin:22px 0}.page-intro p{max-width:620px;color:#707168;font-size:13px;line-height:2}.page-intro .kicker{font:9px 'DM Mono';letter-spacing:.15em;color:#77796f}
+@media(max-width:760px){.page-intro{padding:54px 0 20px}}
+</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand" href="index.html">M.<small>MSOURCE</small></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content"><section class="splash" id="splash" aria-label="Welcome to Msource">
   <div class="splash-top"><span class="splash-brand">M. / MSOURCE</span></div>
   <div class="splash-main">
     <h1 class="splash-title">Study hard.<br><em>Study with M.</em></h1>
@@ -142,103 +141,4 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
     <button class="splash-enter" id="enterSite" type="button">ENTER MSOURCE <span>↗</span></button>
   </div>
   <div class="splash-bottom"><span>MSOURCE</span></div>
-</section>
-<header class="head"><a class="brand" href="#home">M.<small>MSOURCE</small></a><nav class="nav"><a href="#library">Library</a><a href="#events">The four events</a><a href="#directory">Directory</a><a href="#people">People</a><a href="#about">About</a><a href="history.html" target="_blank" rel="noreferrer">SJIIS History ↗</a></nav><a class="navcta" href="#library">Explore ↗</a></header>
-<main id="main-content"><section class="hero wrap" id="home"><div><div class="eyebrow">AN INDEPENDENT WSC RESOURCE STUDIO</div><h1>Study hard.<br><span class="serif">Study with M.</span></h1><p class="intro">A growing library for curious scholars. Understand the events, sharpen your skills and find better ways to prepare.</p><a class="cta" href="#library">EXPLORE THE LIBRARY ↘</a></div><div class="mascot"><img src="assets/msource-logo.png" alt="Msource logo"></div></section>
-<div class="ticker">DEBATE　✳　CHALLENGE　✳　SCHOLARS BOWL　✳　COLLABORATIVE WRITING</div>
-<section class="section wrap"><div class="kicker">01 / WHAT WE'RE ABOUT</div><h2 class="heading">More than notes.<br><span class="serif">A smarter way</span><br>to prepare.</h2><p class="desc">The World Scholar’s Cup rewards curiosity across subjects, confidence in communication and the ability to connect ideas. Msource brings preparation into one place: event explainers, study resources and practical guidance scholars can adapt to their own learning.</p></section>
-<section class="section dark" id="library"><div class="wrap"><div class="kicker">02 / THE RESOURCE LIBRARY</div><h2 class="heading">Find your<br><span class="serif">next advantage.</span></h2><p class="desc">Browse by event or search for a specific skill. Every item is labelled honestly: working slide links are available now; outlined topics are mapped for future guides, not presented as finished resources.</p><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="debate" aria-pressed="false">Debate</button><button class="filter" data-filter="challenge" aria-pressed="false">Challenge</button><button class="filter" data-filter="writing" aria-pressed="false">Writing</button><button class="filter" data-filter="study" aria-pressed="false">Study</button></div><label class="search-label" for="search">Search resources</label><input class="search" id="search" type="search" placeholder="Search by topic or skill…" aria-label="Search resources"></div><p class="result-count" id="result-count" aria-live="polite"></p><div class="cards" id="cards"></div><p class="noresults" id="noresults" hidden>No resources match that search.</p><p class="note"><b>A note on availability.</b> The planning document contains more guide topics than finished slide decks. Items marked “outlined”, “planned” or “in development” are mapped for future work. Only the WSC overview, Team Debate and Study Techniques decks had direct slide URLs in the supplied plan.</p></div></section>
-<section class="section wrap" id="events"><div class="kicker">03 / THE FOUR EVENTS</div><h2 class="heading">Know the format.<br><span class="serif">Then make it yours.</span></h2><div class="details">
-<div class="detail"><b>01</b><div><h3>Scholars Challenge</h3><p>An individual multiple-choice event covering the annual curriculum. The planning notes describe 120 questions with five options each, 60 minutes at regionals and 75 minutes at globals and the TOC. They also describe fractional scoring when multiple answers are selected. Confirm current tournament rules before competing.</p></div></div>
-<div class="detail"><b>02</b><div><h3>Scholars Bowl</h3><p>A team-based quiz event. Questions are presented to the room and teams submit answers using provided clickers. Sections can vary in difficulty and time, with occasional bonus rounds. The planning notes say scholars may discuss answers with peers during this event.</p></div></div>
-<div class="detail"><b>03</b><div><h3>Collaborative Writing</h3><p>Teams discuss curriculum-linked topics before scholars produce their own individual pieces. Possible formats include essays, persuasive arguments, poems, scripts or other suitable creative work. The planning document records a 2025 rubric with six categories, which should be checked against the current rubric.</p></div></div>
-<div class="detail"><b>04</b><div><h3>Team Debate</h3><p>A three-on-three debate built around a motion connected to the annual curriculum. The planning notes describe 15 minutes of preparation, speeches of up to four minutes, short rebuttal-preparation intervals and a feedback period. They also describe individual scores and a teamwork score. Check the latest official rules for the current format.</p><p><a class="cta" href="https://docs.google.com/presentation/d/1Gf-EvVWITJ0vUrCEV_ZREsV_WXh5yfl4bCjpP06R_b8/edit?usp=drivesdk" target="_blank" rel="noreferrer">Open the combined WSC event slides ↗</a></p></div></div></div><p class="note">All four event explainers use the same combined event presentation. There are no separate event slide decks.</p></section>
-<section class="section dark" id="directory"><div class="wrap"><div class="kicker">04 / BEYOND THE LIBRARY</div><h2 class="heading">Good resources<br><span class="serif">travel further.</span></h2><p class="desc">A discovery list of community-made WSC resources identified in the Msource planning document. These are not endorsements or verified live links.</p><div class="directory">
-<div class="dir"><div><b>IGNITION</b><p>Guides, event explainers, quizzes, mock-practice ideas, writing topics and debate resources.</p></div><small>LINK TO VERIFY</small></div>
-<div class="dir"><div><b>Beijing Alpacca</b><p>Context and art notes, general debate guidance, debate motions and mock Scholars Bowl material.</p></div><small>LINK TO VERIFY</small></div>
-<div class="dir"><div><b>Pocketpwaa</b><p>Study guides, revision material, quizzes and Debate, Challenge and Writing guides. Update status was uncertain in the plan.</p></div><small>UPDATE TO CHECK</small></div>
-<div class="dir"><div><b>Pwaaprep</b><p>Guides, quizzes, Challenge practice, debate motions and writing topics.</p></div><small>LINK TO VERIFY</small></div>
-<div class="dir"><div><b>Pwaa Pwaa Revolution</b><p>A guide, quiz, WSC overview and calendar were listed in the plan.</p></div><small>LINK TO VERIFY</small></div>
-<div class="dir"><div><b>Scholars Cornucopia</b><p>Fact files, topic quizzes, mock events, collaborative-writing prompts, debate motions and writing exemplars.</p></div><small>LINK TO VERIFY</small></div>
-<div class="dir"><div><b>Pwaaperation</b><p>Practice quizzes and mocks, event guides, a calendar and updates.</p></div><small>LINK TO VERIFY</small></div></div><p class="note">Direct URLs were not included in the supplied planning document, so these directory entries are intentionally not linked until checked.</p></div></section>
-<section class="section wrap" id="people">
-<div class="kicker">05 / THE PEOPLE BEHIND MSOURCE</div>
-<h2 class="heading">Built by scholars.<br><span class="serif">Shaped by experience.</span></h2>
-<p class="desc">Msource is made by people who know the World Scholar’s Cup from the inside: competing, learning, creating resources and helping other scholars prepare.</p>
-<div class="people">
-<article class="person">
-<div class="role">FOUNDER</div>
-<h3>Daniel Tan</h3>
-<p>Daniel founded Msource, bringing together his experience as a WSC scholar with the ambition to make preparation clearer and more accessible. He contributes to the site’s development, administration and review of event guides.</p>
-<div class="honours"><b>SELECTED INDIVIDUAL ACHIEVEMENTS</b><ul><li>2023 Kuala Lumpur Regional: 2nd, Individual Challenge.</li><li>2024 Kuala Lumpur Regional: 2nd, Champion Scholars and 2nd, Individual Challenge.</li><li>2025 Tournament of Champions: 2nd, Champion Scholars and 2nd, Individual Challenge.</li><li>2025 Kuala Lumpur Regional: 1st, Champion Scholars, plus four subject awards and the Jac Khor Award.</li></ul></div>
-</article>
-<article class="person">
-<div class="role">FOUNDING TEAM</div>
-<h3>Jaden Kim</h3>
-<p>Jaden is part of the team behind Msource, contributing to the development and presentation of its learning resources.</p>
-<div class="honours"><b>AWARDS</b><p>The archive records a 2022 Literature and Media subject award for “Jaden S.” We have not attributed it here because the archive does not confirm that this is Jaden Kim.</p></div>
-</article>
-<article class="person">
-<div class="role">CO-FOUNDER</div>
-<h3>Nathanael</h3>
-<p>Nathanael helps shape Msource’s resources and design direction, with a focus on turning competition experience into practical guidance for other scholars.</p>
-<div class="honours"><b>SELECTED INDIVIDUAL ACHIEVEMENTS</b><ul><li>2026 Da Nang Global: 1st, Champion Scholar; 5th, Debate Champions and 5th, Challenge Champions.</li><li>2026 Da Nang Global: History subject winner.</li><li>2026 Kuala Lumpur Regional: 3rd, Champion Scholars and History subject winner.</li></ul></div>
-<a class="photo-link" href="https://transfer.it/t/sXXVcM5lTLiL" target="_blank" rel="noreferrer">VIEW DA NANG PICTURES ↗</a>
-</article>
-</div>
-<p class="note">Achievements shown here are individual results recorded in the SJIIS history archive. Team awards are not included.</p>
-</section><section class="section wrap" id="about"><div class="about"><div><div class="kicker">06 / ABOUT MSOURCE</div><h2 class="heading">Made by scholars.<br><span class="serif">For scholars.</span></h2></div><div><p>Msource is an independent World Scholar’s Cup resource studio and a resource partner to the SJIIS WSC Team. It brings together event explainers, study resources and practical guidance to help scholars prepare with more clarity.</p><p><b>Project credits</b><br>Daniel — site development, administration and event-guide review.<br>Nathanael & Jaden — resource drafting and design direction.</p></div></div></section></main>
-<section class="partner-strip" aria-label="Msource partner website">
-  <div class="partner-inner">
-    <div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div>
-    <a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noreferrer">VISIT PARTNER WEBSITE <span>↗</span></a>
-  </div>
-</section>
-<footer class="foot"><span>MSOURCE</span><span>STUDY HARD. STUDY WITH M.</span><span>© 2026</span></footer>
-<script>
-const splash=document.querySelector('#splash');
-document.querySelector('#enterSite').addEventListener('click',()=>{
-  splash.classList.add('is-gone');
-  document.body.classList.remove('splash-open');
-  window.setTimeout(()=>splash.remove(),700);
-});
-document.addEventListener('keydown',event=>{
-  if(event.key==='Escape' && splash && !splash.classList.contains('is-gone')) document.querySelector('#enterSite').click();
-});
-const items = [["debate","Basic overview to debating in WSC","Basic overview to debating in WSC","IN PLAN","Open introduction to debate slides","https://docs.google.com/presentation/d/1xzdN-MoMTIzXRgOrLOz_MGtsjvU1spFjSG1OSxXBEuE/edit?usp=drivesdk","DEBATE"],["debate","WSC scoring guidelines","Include the WSC scoring guidelines","IN PLAN","","","DEBATE"],["debate","WSC’s debate format","WSC’s debate format","IN PLAN","","","DEBATE"],["debate","Speaker roles","Speaker roles","IN PLAN","","","DEBATE"],["debate","Arguments","Arguments","IN PLAN","","","DEBATE"],["debate","Setup","Setup","IN PLAN","","","DEBATE"],["debate","Weighing","Weighing","IN PLAN","","","DEBATE"],["debate","Prep time","Prep time","IN PLAN","","","DEBATE"],["debate","Structure","Structure","IN PLAN","","","DEBATE"],["debate","Strategy","Strategy","IN PLAN","","","DEBATE"],["debate","Etiquette","Etiquette","IN PLAN","","","DEBATE"],["debate","Feedback","Feedback","IN PLAN","","","DEBATE"],["debate","Intros and conclusions","Intros and conclusions","IN PLAN","","","DEBATE"],["debate","Note taking","Note taking","IN PLAN","","","DEBATE"],["debate","Style","Style","IN PLAN","","","DEBATE"],["debate","Rebuttals","Rebuttals","IN PLAN","","","DEBATE"],["debate","Miscellaneous tips","Miscellaneous tips","IN PLAN","","","DEBATE"],["debate","Motion bank","Motion bank","IN PLAN","","","DEBATE"],["challenge","Articles","Articles","IN PLAN","","","CHALLENGE"],["challenge","Poems","Poems","IN PLAN","","","CHALLENGE"],["challenge","Music","Music","IN PLAN","","","CHALLENGE"],["challenge","Art","Art","IN PLAN","","","CHALLENGE"],["challenge","Terms","Terms","IN PLAN","","","CHALLENGE"],["challenge","Random quests","Random quests","IN PLAN","","","CHALLENGE"],["challenge","Challenge strategy","Challenge strategy","IN PLAN","","","CHALLENGE"],["writing","Formats of responses","Formats of responses","IN PLAN","","","WRITING"],["writing","General advice on what a good response should have","General advice on what a good response should have","IN PLAN","","","WRITING"],["writing","How to plan","How to plan","IN PLAN","","","WRITING"],["writing","Time breakdown","Time breakdown","IN PLAN","","","WRITING"],["study","Notetaking formats and tips","Notetaking formats and tips","IN PLAN","","","STUDY"],["study","Study techniques/methods","Study techniques/methods","SLIDES LINKED","Open study techniques slides","https://docs.google.com/presentation/d/12SADqLjPxaffvyNT8CtE2Zvp65j7r2S3DWeUx-qPe70/edit?usp=drivesdk","STUDY"],["study","What is WSC?","An overview of the programme for newcomers","SLIDES LINKED","Open WSC overview slides","https://docs.google.com/presentation/d/1dTgxGbCzM-TZJ53B9WsnZulN4_BzHt3ck26Clk5LmFw/edit?usp=drivesdk","WSC OVERVIEW"]];
-const cards=document.querySelector('#cards');
-function render(){
- const filter=document.querySelector('.filter.active')?.dataset.filter||'all';
- const q=document.querySelector('#search').value.trim().toLowerCase();
- cards.innerHTML='';
- let count=0;
- items.forEach((it,i)=>{
-  if(filter!=='all'&&it[0]!==filter)return;
-  if(q&&!it.join(' ').toLowerCase().includes(q))return;
-  count++;
-  const el=document.createElement('article');el.className='card';
-  const meta=document.createElement('div');meta.className='meta';meta.innerHTML='<span>'+it[0].toUpperCase()+' / '+String(i+1).padStart(2,'0')+'</span><span class="status">'+it[3]+'</span>';
-  const h=document.createElement('h3');h.textContent=it[1];
-  const p=document.createElement('p');p.textContent=it[2];
-  const tags=document.createElement('div');tags.className='tags';tags.textContent=it[6];
-  el.append(meta,h,p,tags);
-  if(it[5]){const a=document.createElement('a');a.href=it[5];a.target='_blank';a.rel='noopener noreferrer';a.textContent=it[4]+' ↗';el.append(a)}
-  else{const pending=document.createElement('div');pending.className='pending';pending.textContent=it[3]==='REFERENCE ONLY'?'Current rubric to be checked':'No link listed in plan';el.append(pending)}
-  cards.append(el);
- });
- document.querySelector('#noresults').hidden=count!==0;
- document.querySelector('#result-count').textContent='Showing '+count+' of '+items.length+' listed resources';
-}
-const filters=[...document.querySelectorAll('.filter')];
-filters.forEach(b=>{
- const category=b.dataset.filter;
- const count=category==='all'?items.length:items.filter(it=>it[0]===category).length;
- b.textContent=(category==='all'?'All':category[0].toUpperCase()+category.slice(1))+' '+count;
- if(count===0)b.hidden=true;
- b.addEventListener('click',()=>{
-  filters.forEach(x=>{const active=x===b;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});
-  render();
- });
-});
-document.querySelector('#search').addEventListener('input',render);render();
-</script></body></html>
+</section><main id="main-content"><section class="hero wrap" id="home"><div><div class="eyebrow">AN INDEPENDENT WSC RESOURCE STUDIO</div><h1>Study hard.<br><span class="serif">Study with M.</span></h1><p class="intro">A growing library for curious scholars. Understand the events, sharpen your skills and find better ways to prepare.</p><a class="cta" href="#library">EXPLORE THE LIBRARY ↘</a></div><div class="mascot"><img src="assets/msource-logo.png" alt="Msource logo"></div></section><div class="ticker">DEBATE　✳　CHALLENGE　✳　SCHOLARS BOWL　✳　COLLABORATIVE WRITING</div><section class="section wrap"><div class="kicker">01 / WHAT WE'RE ABOUT</div><h2 class="heading">More than notes.<br><span class="serif">A smarter way</span><br>to prepare.</h2><p class="desc">The World Scholar’s Cup rewards curiosity across subjects, confidence in communication and the ability to connect ideas. Msource brings preparation into one place: event explainers, study resources and practical guidance scholars can adapt to their own learning.</p><a class="cta" href="library.html">BROWSE THE LIBRARY ↗</a></section></main></main><section class="partner-strip" aria-label="Msource partner website"><div class="partner-inner"><div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div><a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">VISIT PARTNER WEBSITE <span>↗</span></a></div></section><footer class="foot"><span>MSOURCE</span><span>STUDY HARD. STUDY WITH M.</span><span>© 2026</span></footer><script>const splash=document.querySelector('#splash');document.querySelector('#enterSite').addEventListener('click',()=>{splash.classList.add('is-gone');document.body.classList.remove('splash-open');window.setTimeout(()=>splash.remove(),700)});document.addEventListener('keydown',event=>{if(event.key==='Escape'&&splash&&!splash.classList.contains('is-gone'))document.querySelector('#enterSite').click()});</script></body></html>
