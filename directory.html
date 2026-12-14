@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f7f3"><meta name="description" content="Msource is an independent World Scholar's Cup resource studio."><title>WSC Directory | Msource</title><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050607"><meta name="description" content="Msource is an independent World Scholar's Cup resource studio."><title>WSC Directory | Msource</title><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
 :root{--paper:#f7f6f2;--ink:#20211f;--muted:#74766f;--line:#d9d8d1;--accent:#7d3028}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Manrope',Arial,sans-serif;-webkit-font-smoothing:antialiased}.wrap{width:min(1120px,88%);margin:auto}
 .head{position:sticky;top:0;z-index:5;background:rgba(247,246,242,.96);color:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 6%;min-height:68px;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
@@ -133,7 +133,46 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
 
 .page-intro{padding:76px 0 30px}.page-intro h1{font:500 clamp(56px,7vw,88px)/.95 'Cormorant Garamond',Georgia,serif;letter-spacing:-.05em;margin:22px 0}.page-intro p{max-width:620px;color:#707168;font-size:13px;line-height:2}.page-intro .kicker{font:9px 'DM Mono';letter-spacing:.15em;color:#77796f}
 @media(max-width:760px){.page-intro{padding:54px 0 20px}}
-</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand" href="index.html">M.<small>MSOURCE</small></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">03 / THE WIDER WSC COMMUNITY</div><h1>Good resources <em>travel further.</em></h1><p>A discovery list of community-made WSC resources identified in the Msource planning document. These are not endorsements or verified live links.</p></section><section class="section dark" id="directory"><div class="wrap"><div class="kicker">04 / BEYOND THE LIBRARY</div><h2 class="heading">Good resources<br><span class="serif">travel further.</span></h2><p class="desc">A discovery list of community-made WSC resources identified in the Msource planning document. These are not endorsements or verified live links.</p><div class="directory">
+
+/* MSOURCE / dark infrastructure system */
+:root{--paper:#050607;--ink:#f4f5f4;--muted:#92989a;--line:#252a2c;--accent:#b6f36b;--panel:#0b0e10}
+html{background:#050607;scroll-padding-top:90px}
+body{background:#050607;color:#f4f5f4;font-family:Arial,Helvetica,sans-serif;letter-spacing:-.025em}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent 88%)}
+.wrap{width:min(1180px,88%)}
+.head{min-height:78px;padding:0 6%;background:rgba(5,6,7,.82);border-bottom:1px solid #22282a;backdrop-filter:blur(18px);color:#f4f5f4}
+.brand{font:700 22px Arial,sans-serif;letter-spacing:-.09em;color:#f5f6f4}.brand small{font:9px 'DM Mono';letter-spacing:.2em;color:#92989a}
+.nav{gap:clamp(13px,2vw,27px)}.nav a{font:11px 'DM Mono';color:#a4abad;transition:color .2s}.nav a:hover,.nav a:focus{color:var(--accent)}
+.navcta{font:10px 'DM Mono';color:var(--accent);border-color:#b6f36b}
+.skip-link{background:#b6f36b;color:#050607}
+.eyebrow,.kicker,.meta,.foot,.page-intro .kicker{font:9px 'DM Mono';letter-spacing:.17em;text-transform:uppercase;color:#9aa2a4}
+.hero{min-height:650px;padding:112px 0 105px;grid-template-columns:1.25fr .75fr;gap:8%;position:relative}
+.hero:after{content:"";position:absolute;right:4%;top:17%;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle,rgba(147,220,95,.13),rgba(147,220,95,.035) 42%,transparent 70%);filter:blur(8px);pointer-events:none}
+.hero h1,.page-intro h1{font:600 clamp(66px,9.2vw,124px)/.88 Arial,sans-serif;letter-spacing:-.095em;color:#f4f5f4;margin:30px 0 26px;max-width:900px}
+.hero .serif,.heading .serif{font-family:Arial,sans-serif;font-style:normal;color:#a9b0b1}
+.intro,.desc,.page-intro p{font-size:14px;line-height:1.9;color:#a3abad;max-width:540px}
+.cta{font:10px 'DM Mono';letter-spacing:.12em;color:var(--accent);border-color:#526b3c;text-transform:uppercase}
+.mascot{border:1px solid #252d2d;background:radial-gradient(circle at 50% 45%,#18211a 0%,#080b0c 58%);padding:30px;min-height:300px;position:relative;z-index:1}
+.mascot:after{content:"MS / 001";position:absolute;bottom:16px;left:18px;font:9px 'DM Mono';letter-spacing:.15em;color:#6f7978}
+.mascot img{width:min(100%,300px);filter:drop-shadow(0 0 36px rgba(182,243,107,.12))}
+.ticker{background:#090c0d;color:#aeb7b7;border-color:#22292a;font:9px 'DM Mono';letter-spacing:.19em;padding:18px}
+.section{padding:104px 0}.dark{background:transparent;color:#f4f5f4}
+.heading{font:600 clamp(48px,6.6vw,82px)/.94 Arial,sans-serif;letter-spacing:-.085em;color:#f3f5f4;margin:25px 0}
+.toolbar{border-color:#252b2d}.filter{font:10px 'DM Mono';color:#9aa2a4;border:1px solid transparent;border-radius:3px}.filter.active,.filter:hover{background:#b6f36b;color:#080b08;border-color:#b6f36b}
+.search{font:11px 'DM Mono';color:#f4f5f4;border-color:#343d3e}.search::placeholder{color:#747d7e}.search:focus{border-color:#b6f36b}
+.result-count{color:#8e9999}
+.cards{border-color:#252c2d}.card{border-color:#252c2d;transition:background .2s,border-color .2s}.card:hover{background:#0b1010;border-color:#455344}.card h3,.detail h3{font:600 23px Arial,sans-serif;letter-spacing:-.045em;color:#f2f4f2}.card p,.detail p,.person p,.person ul,.about p,.dir p{color:#9ba4a5}.card a,.card .pending{color:#b6f36b;border-color:#455a36;font:9px 'DM Mono';letter-spacing:.08em}.card .pending{color:#899394;border-color:#303839}.status{color:#a7b1af}
+.note{border-color:#283031;color:#899394}.details,.directory{border-color:#293031}.detail{border-color:#293031}.detail b{color:#b6f36b;font:10px 'DM Mono'}
+.dir{border-color:#293031}.dir:hover{background:#0c1111}.dir b{font:600 19px Arial,sans-serif;color:#f1f3f2}.dir small{color:#b6f36b;font:9px 'DM Mono'}
+.people{border-color:#293031}.person{background:#090d0e;border-color:#293031}.person:hover{background:#0d1312}.person .role{color:#b6f36b}.person h3{font:600 30px Arial,sans-serif;letter-spacing:-.06em}.person .honours{border-color:#293031}.person .honours b{color:#a0aaaa}.person .photo-link{background:#b6f36b;color:#080b08;border-color:#b6f36b}.person .photo-link:hover{background:transparent;color:#b6f36b}
+.about{border-color:#293031}
+.page-intro{padding:104px 0 30px;position:relative}.page-intro h1{font-size:clamp(58px,8vw,100px);max-width:950px}.page-intro h1 em{font-style:normal;color:#a9b0b1}
+.partner-strip{background:#090d0e;border-color:#283031}.partner-label{color:#899394}.partner-inner h2{font:600 30px Arial,sans-serif;color:#f4f5f4;letter-spacing:-.06em}.partner-inner p{color:#9ba4a5}.partner-button{background:#b6f36b;color:#080b08;border-color:#b6f36b;font:600 9px 'DM Mono'}.partner-button:hover{background:transparent;color:#b6f36b}
+.foot{background:#050607;color:#858f90;border-color:#252c2d}
+.splash{display:none!important}
+@media(max-width:760px){.head{padding:16px 6%;}.nav{gap:12px 16px}.hero{grid-template-columns:1fr;padding:76px 0 66px;gap:35px;min-height:0}.hero h1{font-size:clamp(62px,14vw,88px)}.mascot{min-height:220px}.section{padding:76px 0}.page-intro{padding:66px 0 20px}.page-intro h1{font-size:clamp(54px,13vw,76px)}.card{background:transparent}.partner-inner{align-items:flex-start}}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:rise .8s both}.hero .intro{animation:rise .8s .12s both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}}
+</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand" href="index.html">M.<small>MSOURCE</small></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">03 / THE WIDER WSC COMMUNITY</div><h1>Good resources <em>travel further.</em></h1><p>A discovery list of community-made WSC resources identified in the Msource planning document. These are not endorsements or verified live links.</p></section><section class="section dark" id="directory"><div class="wrap"><div class="kicker">THE NETWORK / DISCOVERY INDEX</div><div class="directory">
 <div class="dir"><div><b>IGNITION</b><p>Guides, event explainers, quizzes, mock-practice ideas, writing topics and debate resources.</p></div><small>LINK TO VERIFY</small></div>
 <div class="dir"><div><b>Beijing Alpacca</b><p>Context and art notes, general debate guidance, debate motions and mock Scholars Bowl material.</p></div><small>LINK TO VERIFY</small></div>
 <div class="dir"><div><b>Pocketpwaa</b><p>Study guides, revision material, quizzes and Debate, Challenge and Writing guides. Update status was uncertain in the plan.</p></div><small>UPDATE TO CHECK</small></div>
