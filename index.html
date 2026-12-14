@@ -26,7 +26,36 @@
 .about{display:grid;grid-template-columns:1fr 1fr;gap:12%}.about p{color:#696b64;line-height:1.8;font-size:13px}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid var(--line);margin-top:38px}.person{padding:22px 0;border-bottom:1px solid var(--line)}.person .role{font:10px 'DM Mono';letter-spacing:.1em;color:var(--accent)}.person h3{font:500 30px 'Newsreader',Georgia,serif;letter-spacing:-.03em;margin:12px 0 8px}.person p{font-size:13px;line-height:1.8;color:#696b64}.person .honours{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.person .honours b{display:block;font:10px 'DM Mono';letter-spacing:.08em;color:var(--muted);margin-bottom:8px}.person ul{padding-left:17px;margin:0;color:#696b64;font-size:12px;line-height:1.9}.person .photo-link{display:inline-block;margin-top:18px;padding:11px 16px;background:var(--accent);color:#fff;text-decoration:none;font:600 11px 'DM Sans';letter-spacing:.03em;border:1px solid var(--accent);transition:background .2s,color .2s}.person .photo-link:hover{background:transparent;color:var(--accent)}
 .foot{background:var(--paper);padding:22px 6%;display:flex;justify-content:space-between;color:#777970;border-top:1px solid var(--line)}.noresults{color:#777;padding:20px 0}
-@media(max-width:760px){.people{grid-template-columns:1fr}.head{position:relative;flex-wrap:wrap;gap:12px;padding:15px 6%}.nav{order:3;width:100%;gap:18px;flex-wrap:wrap}.nav a{font-size:11px}.hero{grid-template-columns:1fr;padding:58px 0;gap:28px;min-height:0}.mascot{min-height:150px;border-left:0;border-top:1px solid var(--line)}.mascot strong{font-size:90px}.card{grid-template-columns:1fr auto;grid-template-areas:"meta meta" "title title" "desc desc" "tags tags" "link link";row-gap:7px;padding:18px 2px}.meta{flex-direction:row;flex-wrap:wrap;align-items:center}.card a,.card .pending{margin-top:7px}.section{padding:62px 0}.about{grid-template-columns:1fr}.foot{flex-wrap:wrap;gap:12px}.toolbar{align-items:stretch}.search{width:100%}}</style></head><body>
+@media(max-width:760px){.people{grid-template-columns:1fr}.head{position:relative;flex-wrap:wrap;gap:12px;padding:15px 6%}.nav{order:3;width:100%;gap:18px;flex-wrap:wrap}.nav a{font-size:11px}.hero{grid-template-columns:1fr;padding:58px 0;gap:28px;min-height:0}.mascot{min-height:150px;border-left:0;border-top:1px solid var(--line)}.mascot strong{font-size:90px}.card{grid-template-columns:1fr auto;grid-template-areas:"meta meta" "title title" "desc desc" "tags tags" "link link";row-gap:7px;padding:18px 2px}.meta{flex-direction:row;flex-wrap:wrap;align-items:center}.card a,.card .pending{margin-top:7px}.section{padding:62px 0}.about{grid-template-columns:1fr}.foot{flex-wrap:wrap;gap:12px}.toolbar{align-items:stretch}.search{width:100%}}
+/* Opening screen */
+.splash{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:auto 1fr auto;background:#f2f0e9;color:#20211f;padding:30px clamp(22px,6vw,88px) 24px;overflow:hidden;transition:opacity .65s ease,visibility .65s ease}
+.splash:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.95%,rgba(32,33,31,.055) 50%,transparent 50.05%),linear-gradient(rgba(32,33,31,.045) 1px,transparent 1px);background-size:100% 100%,100% 88px;pointer-events:none}
+.splash.is-gone{opacity:0;visibility:hidden;pointer-events:none}
+.splash-top,.splash-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.splash-brand{font:500 13px 'DM Mono';letter-spacing:.16em}.splash-index{font:10px 'DM Mono';letter-spacing:.1em;color:#77766e}
+.splash-main{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:38px 0}
+.splash-kicker{font:10px 'DM Mono';letter-spacing:.16em;color:var(--accent);margin-bottom:clamp(20px,4vh,42px)}
+.splash-title{font:500 clamp(64px,12.5vw,176px)/.82 'Newsreader',Georgia,serif;letter-spacing:-.065em;margin:0;max-width:1100px}
+.splash-title em{font-weight:500;color:var(--accent)}
+.splash-sub{font:11px 'DM Mono';letter-spacing:.1em;color:#77766e;margin-top:clamp(25px,5vh,54px)}
+.splash-enter{display:inline-flex;align-items:center;gap:34px;background:#20211f;color:#f7f6f2;border:1px solid #20211f;padding:17px 20px;font:600 11px 'DM Sans';letter-spacing:.1em;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.splash-enter:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.splash-enter span{font-size:17px;font-weight:400}
+.splash-bottom{font:9px 'DM Mono';letter-spacing:.1em;color:#77766e;border-top:1px solid #d5d2c9;padding-top:15px}
+body.splash-open{overflow:hidden}
+@media(max-width:650px){.splash{padding:22px 22px 18px}.splash-title{font-size:clamp(58px,15vw,100px)}.splash-bottom{font-size:8px}.splash-index{display:none}.splash-enter{padding:15px 16px}}
+@media(prefers-reduced-motion:reduce){.splash{transition:none}.splash-enter{transition:none}}
+</style></head><body class="splash-open">
+<section class="splash" id="splash" aria-label="Welcome to Msource">
+  <div class="splash-top"><span class="splash-brand">M. / MSOURCE</span><span class="splash-index">AN INDEPENDENT WSC RESOURCE STUDIO</span></div>
+  <div class="splash-main">
+    <div class="splash-kicker">WELCOME TO MSOURCE&nbsp; / &nbsp;01</div>
+    <h1 class="splash-title">Study hard.<br><em>Study with M.</em></h1>
+    <div class="splash-sub">THINK DEEPER. PREPARE BETTER. GO FURTHER.</div>
+    <button class="splash-enter" id="enterSite" type="button">ENTER MSOURCE <span>↗</span></button>
+  </div>
+  <div class="splash-bottom"><span>WORLD SCHOLAR’S CUP RESOURCES</span><span>EST. FOR CURIOUS MINDS</span></div>
+</section>
 <header class="head"><a class="brand" href="#home">M.<small>MSOURCE</small></a><nav class="nav"><a href="#library">Library</a><a href="#events">The four events</a><a href="#directory">Directory</a><a href="#people">People</a><a href="#about">About</a><a href="history.html" target="_blank" rel="noreferrer">SJIIS History ↗</a></nav><a class="navcta" href="#library">Explore ↗</a></header>
 <main><section class="hero wrap" id="home"><div><div class="eyebrow">AN INDEPENDENT WSC RESOURCE STUDIO</div><h1>Study hard.<br><span class="serif">Study with M.</span></h1><p class="intro">A growing library for curious scholars. Understand the events, sharpen your skills and find better ways to prepare.</p><a class="cta" href="#library">EXPLORE THE LIBRARY ↘</a></div><div class="mascot"><img src="assets/msource-logo.png" alt="Msource logo"></div></section>
 <div class="ticker">DEBATE　✳　CHALLENGE　✳　SCHOLARS BOWL　✳　COLLABORATIVE WRITING</div>
@@ -74,6 +103,15 @@
 </section><section class="section wrap" id="about"><div class="about"><div><div class="kicker">06 / ABOUT MSOURCE</div><h2 class="heading">Made by scholars.<br><span class="serif">For scholars.</span></h2></div><div><p>Msource is an independent World Scholar’s Cup resource studio and a resource partner to the SJIIS WSC Team. It brings together event explainers, study resources and practical guidance to help scholars prepare with more clarity.</p><p><b>Project credits</b><br>Daniel — site development, administration and event-guide review.<br>Nathanael & Jaden — resource drafting and design direction.</p></div></div></section></main>
 <footer class="foot"><span>MSOURCE</span><span>STUDY HARD. STUDY WITH M.</span><span>© 2026</span></footer>
 <script>
+const splash=document.querySelector('#splash');
+document.querySelector('#enterSite').addEventListener('click',()=>{
+  splash.classList.add('is-gone');
+  document.body.classList.remove('splash-open');
+  window.setTimeout(()=>splash.remove(),700);
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape' && splash && !splash.classList.contains('is-gone')) document.querySelector('#enterSite').click();
+});
 const items = [["debate","Basic overview to debating in WSC","Basic overview to debating in WSC","IN PLAN","Open introduction to debate slides","https://docs.google.com/presentation/d/1xzdN-MoMTIzXRgOrLOz_MGtsjvU1spFjSG1OSxXBEuE/edit?usp=drivesdk","DEBATE"],["debate","WSC scoring guidelines","Include the WSC scoring guidelines","IN PLAN","","","DEBATE"],["debate","WSC’s debate format","WSC’s debate format","IN PLAN","","","DEBATE"],["debate","Speaker roles","Speaker roles","IN PLAN","","","DEBATE"],["debate","Arguments","Arguments","IN PLAN","","","DEBATE"],["debate","Setup","Setup","IN PLAN","","","DEBATE"],["debate","Weighing","Weighing","IN PLAN","","","DEBATE"],["debate","Prep time","Prep time","IN PLAN","","","DEBATE"],["debate","Structure","Structure","IN PLAN","","","DEBATE"],["debate","Strategy","Strategy","IN PLAN","","","DEBATE"],["debate","Etiquette","Etiquette","IN PLAN","","","DEBATE"],["debate","Feedback","Feedback","IN PLAN","","","DEBATE"],["debate","Intros and conclusions","Intros and conclusions","IN PLAN","","","DEBATE"],["debate","Note taking","Note taking","IN PLAN","","","DEBATE"],["debate","Style","Style","IN PLAN","","","DEBATE"],["debate","Rebuttals","Rebuttals","IN PLAN","","","DEBATE"],["debate","Miscellaneous tips","Miscellaneous tips","IN PLAN","","","DEBATE"],["debate","Motion bank","Motion bank","IN PLAN","","","DEBATE"],["challenge","Articles","Articles","IN PLAN","","","CHALLENGE"],["challenge","Poems","Poems","IN PLAN","","","CHALLENGE"],["challenge","Music","Music","IN PLAN","","","CHALLENGE"],["challenge","Art","Art","IN PLAN","","","CHALLENGE"],["challenge","Terms","Terms","IN PLAN","","","CHALLENGE"],["challenge","Random quests","Random quests","IN PLAN","","","CHALLENGE"],["challenge","Challenge strategy","Challenge strategy","IN PLAN","","","CHALLENGE"],["writing","Formats of responses","Formats of responses","IN PLAN","","","WRITING"],["writing","General advice on what a good response should have","General advice on what a good response should have","IN PLAN","","","WRITING"],["writing","How to plan","How to plan","IN PLAN","","","WRITING"],["writing","Time breakdown","Time breakdown","IN PLAN","","","WRITING"],["study","Notetaking formats and tips","Notetaking formats and tips","IN PLAN","","","STUDY"],["study","Study techniques/methods","Study techniques/methods","SLIDES LINKED","Open study techniques slides","https://docs.google.com/presentation/d/12SADqLjPxaffvyNT8CtE2Zvp65j7r2S3DWeUx-qPe70/edit?usp=drivesdk","STUDY"],["study","What is WSC?","An overview of the programme for newcomers","SLIDES LINKED","Open WSC overview slides","https://docs.google.com/presentation/d/1dTgxGbCzM-TZJ53B9WsnZulN4_BzHt3ck26Clk5LmFw/edit?usp=drivesdk","WSC OVERVIEW"]];
 const cards=document.querySelector('#cards');
 function render(){
