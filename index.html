@@ -123,7 +123,17 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
 .partner-button span{font-size:16px;font-weight:400}
 .partner-button:hover{background:transparent;color:#242722;transform:translateY(-2px)}
 @media(max-width:650px){.partner-strip{padding:38px 6%}.partner-inner{align-items:flex-start;flex-direction:column}.partner-inner h2{font-size:32px}}
+
+/* Accessibility and library usability refinements */
+.skip-link{position:fixed;top:10px;left:10px;z-index:100;padding:12px 16px;background:var(--ink);color:var(--paper);font:600 11px 'Manrope';text-decoration:none;transform:translateY(-160%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+.search-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.filter:focus-visible,.search:focus-visible,.nav a:focus-visible,.cta:focus-visible,.partner-button:focus-visible,.splash-enter:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.filter{border-radius:2px}
+.result-count{font:9px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:#85857c;margin:20px 0 8px}
+.cards:empty{border-top:0}
 </style></head><body class="splash-open">
+<a class="skip-link" href="#main-content">Skip to content</a>
 <section class="splash" id="splash" aria-label="Welcome to Msource">
   <div class="splash-top"><span class="splash-brand">M. / MSOURCE</span></div>
   <div class="splash-main">
@@ -134,10 +144,10 @@ body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
   <div class="splash-bottom"><span>MSOURCE</span></div>
 </section>
 <header class="head"><a class="brand" href="#home">M.<small>MSOURCE</small></a><nav class="nav"><a href="#library">Library</a><a href="#events">The four events</a><a href="#directory">Directory</a><a href="#people">People</a><a href="#about">About</a><a href="history.html" target="_blank" rel="noreferrer">SJIIS History ↗</a></nav><a class="navcta" href="#library">Explore ↗</a></header>
-<main><section class="hero wrap" id="home"><div><div class="eyebrow">AN INDEPENDENT WSC RESOURCE STUDIO</div><h1>Study hard.<br><span class="serif">Study with M.</span></h1><p class="intro">A growing library for curious scholars. Understand the events, sharpen your skills and find better ways to prepare.</p><a class="cta" href="#library">EXPLORE THE LIBRARY ↘</a></div><div class="mascot"><img src="assets/msource-logo.png" alt="Msource logo"></div></section>
+<main id="main-content"><section class="hero wrap" id="home"><div><div class="eyebrow">AN INDEPENDENT WSC RESOURCE STUDIO</div><h1>Study hard.<br><span class="serif">Study with M.</span></h1><p class="intro">A growing library for curious scholars. Understand the events, sharpen your skills and find better ways to prepare.</p><a class="cta" href="#library">EXPLORE THE LIBRARY ↘</a></div><div class="mascot"><img src="assets/msource-logo.png" alt="Msource logo"></div></section>
 <div class="ticker">DEBATE　✳　CHALLENGE　✳　SCHOLARS BOWL　✳　COLLABORATIVE WRITING</div>
 <section class="section wrap"><div class="kicker">01 / WHAT WE'RE ABOUT</div><h2 class="heading">More than notes.<br><span class="serif">A smarter way</span><br>to prepare.</h2><p class="desc">The World Scholar’s Cup rewards curiosity across subjects, confidence in communication and the ability to connect ideas. Msource brings preparation into one place: event explainers, study resources and practical guidance scholars can adapt to their own learning.</p></section>
-<section class="section dark" id="library"><div class="wrap"><div class="kicker">02 / THE RESOURCE LIBRARY</div><h2 class="heading">Find your<br><span class="serif">next advantage.</span></h2><p class="desc">Browse by event or search for a specific skill. Every item is labelled honestly: working slide links are available now; outlined topics are mapped for future guides, not presented as finished resources.</p><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="all">All 38</button><button class="filter" data-filter="debate">Debate 17</button><button class="filter" data-filter="challenge">Challenge 5</button><button class="filter" data-filter="bowl">Bowl 3</button><button class="filter" data-filter="writing">Writing 4</button><button class="filter" data-filter="study">Study 5</button><button class="filter" data-filter="community">Community 4</button></div><input class="search" id="search" type="search" placeholder="Search the library…"></div><div class="cards" id="cards"></div><p class="noresults" id="noresults" hidden>No resources match that search.</p><p class="note"><b>A note on availability.</b> The planning document contains more guide topics than finished slide decks. Items marked “outlined”, “planned” or “in development” are mapped for future work. Only the WSC overview, Team Debate and Study Techniques decks had direct slide URLs in the supplied plan.</p></div></section>
+<section class="section dark" id="library"><div class="wrap"><div class="kicker">02 / THE RESOURCE LIBRARY</div><h2 class="heading">Find your<br><span class="serif">next advantage.</span></h2><p class="desc">Browse by event or search for a specific skill. Every item is labelled honestly: working slide links are available now; outlined topics are mapped for future guides, not presented as finished resources.</p><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="debate" aria-pressed="false">Debate</button><button class="filter" data-filter="challenge" aria-pressed="false">Challenge</button><button class="filter" data-filter="writing" aria-pressed="false">Writing</button><button class="filter" data-filter="study" aria-pressed="false">Study</button></div><label class="search-label" for="search">Search resources</label><input class="search" id="search" type="search" placeholder="Search by topic or skill…" aria-label="Search resources"></div><p class="result-count" id="result-count" aria-live="polite"></p><div class="cards" id="cards"></div><p class="noresults" id="noresults" hidden>No resources match that search.</p><p class="note"><b>A note on availability.</b> The planning document contains more guide topics than finished slide decks. Items marked “outlined”, “planned” or “in development” are mapped for future work. Only the WSC overview, Team Debate and Study Techniques decks had direct slide URLs in the supplied plan.</p></div></section>
 <section class="section wrap" id="events"><div class="kicker">03 / THE FOUR EVENTS</div><h2 class="heading">Know the format.<br><span class="serif">Then make it yours.</span></h2><div class="details">
 <div class="detail"><b>01</b><div><h3>Scholars Challenge</h3><p>An individual multiple-choice event covering the annual curriculum. The planning notes describe 120 questions with five options each, 60 minutes at regionals and 75 minutes at globals and the TOC. They also describe fractional scoring when multiple answers are selected. Confirm current tournament rules before competing.</p></div></div>
 <div class="detail"><b>02</b><div><h3>Scholars Bowl</h3><p>A team-based quiz event. Questions are presented to the room and teams submit answers using provided clickers. Sections can vary in difficulty and time, with occasional bonus rounds. The planning notes say scholars may discuss answers with peers during this event.</p></div></div>
@@ -212,12 +222,23 @@ function render(){
   const p=document.createElement('p');p.textContent=it[2];
   const tags=document.createElement('div');tags.className='tags';tags.textContent=it[6];
   el.append(meta,h,p,tags);
-  if(it[5]){const a=document.createElement('a');a.href=it[5];a.target='_blank';a.rel='noreferrer';a.textContent=it[4]+' ↗';el.append(a)}
+  if(it[5]){const a=document.createElement('a');a.href=it[5];a.target='_blank';a.rel='noopener noreferrer';a.textContent=it[4]+' ↗';el.append(a)}
   else{const pending=document.createElement('div');pending.className='pending';pending.textContent=it[3]==='REFERENCE ONLY'?'Current rubric to be checked':'No link listed in plan';el.append(pending)}
   cards.append(el);
  });
  document.querySelector('#noresults').hidden=count!==0;
+ document.querySelector('#result-count').textContent='Showing '+count+' of '+items.length+' listed resources';
 }
-document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()}));
+const filters=[...document.querySelectorAll('.filter')];
+filters.forEach(b=>{
+ const category=b.dataset.filter;
+ const count=category==='all'?items.length:items.filter(it=>it[0]===category).length;
+ b.textContent=(category==='all'?'All':category[0].toUpperCase()+category.slice(1))+' '+count;
+ if(count===0)b.hidden=true;
+ b.addEventListener('click',()=>{
+  filters.forEach(x=>{const active=x===b;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});
+  render();
+ });
+});
 document.querySelector('#search').addEventListener('input',render);render();
 </script></body></html>
