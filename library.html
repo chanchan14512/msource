@@ -1,0 +1,172 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f7f3"><meta name="description" content="Msource is an independent World Scholar's Cup resource studio."><title>The Library | Msource</title><style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap');
+:root{--paper:#f7f6f2;--ink:#20211f;--muted:#74766f;--line:#d9d8d1;--accent:#7d3028}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Manrope',Arial,sans-serif;-webkit-font-smoothing:antialiased}.wrap{width:min(1120px,88%);margin:auto}
+.head{position:sticky;top:0;z-index:5;background:rgba(247,246,242,.96);color:var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 6%;min-height:68px;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:25px;letter-spacing:-.04em;color:var(--ink);text-decoration:none}.brand small{font:9px 'DM Mono';letter-spacing:.16em;margin-left:10px;color:var(--muted)}
+.nav{display:flex;gap:28px}.nav a{color:#55574f;text-decoration:none;font-size:12px}.nav a:hover{color:var(--accent)}.navcta{color:var(--accent);padding:9px 0;text-decoration:none;font-size:12px;border-bottom:1px solid var(--accent)}
+.hero{min-height:490px;display:grid;grid-template-columns:1.2fr .8fr;gap:8%;align-items:center;padding:76px 0;position:relative}.eyebrow,.kicker,.meta,.foot{font:10px 'DM Mono';letter-spacing:.08em;color:var(--muted)}
+.hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(58px,7vw,88px);line-height:.99;letter-spacing:-.045em;margin:27px 0 20px}.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-style:italic}
+.intro{font-size:16px;line-height:1.75;color:#65675f;max-width:440px}.cta{display:inline-block;color:var(--accent);padding:11px 0;text-decoration:none;font-size:12px;font-weight:700;border-bottom:1px solid var(--accent);margin-top:18px}
+.mascot{border-left:1px solid var(--line);min-height:230px;display:grid;place-items:center;text-align:center;background:transparent}.mascot img{display:block;width:min(100%,390px);height:auto}.mascot strong{font-family:'Cormorant Garamond',Georgia,serif;font-size:118px;font-weight:500;letter-spacing:-.08em;color:var(--accent)}.mascot span{display:block;font:9px 'DM Mono';letter-spacing:.12em;color:var(--muted);margin-top:8px}
+.ticker{background:#eeede7;color:#5d5f58;text-align:center;padding:14px;font:10px 'DM Mono';letter-spacing:.12em;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section{padding:82px 0}.dark{background:var(--paper);color:var(--ink)}.heading{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(42px,5vw,64px);letter-spacing:-.04em;line-height:1.03;margin:23px 0}.desc{max-width:610px;color:#686a63;line-height:1.8;font-size:14px}
+.toolbar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:18px 0;margin-top:34px}.filters{display:flex;gap:7px;flex-wrap:wrap}
+.filter{border:0;border-bottom:1px solid transparent;background:transparent;color:#66685f;padding:8px 10px;border-radius:0;font:11px 'Manrope';cursor:pointer}.filter.active,.filter:hover{color:var(--accent);border-bottom-color:var(--accent);background:transparent}
+.search{background:transparent;border:0;border-bottom:1px solid #aaa99f;color:var(--ink);padding:9px 2px;min-width:220px;font:12px 'Manrope';outline:none}.search:focus{border-color:var(--accent)}
+.cards{display:block;background:transparent;border:0;border-top:1px solid var(--line);margin-top:8px}
+.card{background:transparent;padding:21px 4px;min-height:0;display:grid;grid-template-columns:145px minmax(0,1fr) 170px;grid-template-areas:"meta title link" "meta desc link" "meta tags link";column-gap:24px;border-bottom:1px solid var(--line);align-items:start}.card[hidden]{display:none}
+.meta{grid-area:meta;display:flex;flex-direction:column;align-items:flex-start;gap:8px;font-size:9px;padding-top:5px}.status{color:#77786f;border:0;padding:0;font-size:9px;white-space:normal;line-height:1.4}
+.card h3{grid-area:title;font-family:'Cormorant Garamond',Georgia,serif;font-size:22px;font-weight:500;letter-spacing:-.015em;margin:0 0 5px}.card p{grid-area:desc;font-size:12px;line-height:1.65;color:#696b64;margin:0;max-width:620px}.tags{grid-area:tags;font:9px 'DM Mono';letter-spacing:.04em;color:#85867e;margin-top:9px}
+.card a,.card .pending{grid-area:link;align-self:center;margin:0;padding:8px 0;color:var(--accent);text-decoration:none;font-size:11px;font-weight:700;border:0;border-bottom:1px solid #c8a9a3;width:max-content;max-width:100%}.card a:hover{color:#4f1e19;border-color:var(--accent)}.card .pending{color:#8b8c84;border-bottom:1px solid var(--line);font-weight:500}
+.note{border-top:1px solid var(--line);margin-top:24px;padding-top:16px;color:#777970;font-size:11px;line-height:1.8;max-width:720px}
+.details{border-top:1px solid var(--line);margin-top:38px}.detail{display:grid;grid-template-columns:55px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}.detail b{font:10px 'DM Mono';color:var(--accent)}.detail h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0 0 7px;font-size:23px}.detail p{margin:0;color:#696b64;font-size:13px;line-height:1.8;max-width:760px}
+.directory{border-top:1px solid #444;margin-top:34px}.dir{display:grid;grid-template-columns:1fr auto;gap:18px;padding:18px 0;border-bottom:1px solid #444}.dir b{font-size:14px}.dir p{color:#888;font-size:12px;margin:6px 0 0;line-height:1.7}.dir small{font:9px 'DM Mono';color:#999;border:0;padding:4px 0;height:max-content}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:12%}.about p{color:#696b64;line-height:1.8;font-size:13px}
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid var(--line);margin-top:38px}.person{padding:22px 0;border-bottom:1px solid var(--line)}.person .role{font:10px 'DM Mono';letter-spacing:.1em;color:var(--accent)}.person h3{font:500 30px 'Cormorant Garamond',Georgia,serif;letter-spacing:-.03em;margin:12px 0 8px}.person p{font-size:13px;line-height:1.8;color:#696b64}.person .honours{margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}.person .honours b{display:block;font:10px 'DM Mono';letter-spacing:.08em;color:var(--muted);margin-bottom:8px}.person ul{padding-left:17px;margin:0;color:#696b64;font-size:12px;line-height:1.9}.person .photo-link{display:inline-block;margin-top:18px;padding:11px 16px;background:var(--accent);color:#fff;text-decoration:none;font:600 11px 'Manrope';letter-spacing:.03em;border:1px solid var(--accent);transition:background .2s,color .2s}.person .photo-link:hover{background:transparent;color:var(--accent)}
+.foot{background:var(--paper);padding:22px 6%;display:flex;justify-content:space-between;color:#777970;border-top:1px solid var(--line)}.noresults{color:#777;padding:20px 0}
+@media(max-width:760px){.people{grid-template-columns:1fr}.head{position:relative;flex-wrap:wrap;gap:12px;padding:15px 6%}.nav{order:3;width:100%;gap:18px;flex-wrap:wrap}.nav a{font-size:11px}.hero{grid-template-columns:1fr;padding:58px 0;gap:28px;min-height:0}.mascot{min-height:150px;border-left:0;border-top:1px solid var(--line)}.mascot strong{font-size:90px}.card{grid-template-columns:1fr auto;grid-template-areas:"meta meta" "title title" "desc desc" "tags tags" "link link";row-gap:7px;padding:18px 2px}.meta{flex-direction:row;flex-wrap:wrap;align-items:center}.card a,.card .pending{margin-top:7px}.section{padding:62px 0}.about{grid-template-columns:1fr}.foot{flex-wrap:wrap;gap:12px}.toolbar{align-items:stretch}.search{width:100%}}
+/* Opening screen */
+.splash{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:auto 1fr auto;background:#f2f0e9;color:#20211f;padding:clamp(30px,5vh,58px) clamp(28px,8vw,124px) clamp(24px,4vh,42px);overflow:hidden;transition:opacity .65s ease,visibility .65s ease}
+.splash:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.95%,rgba(32,33,31,.055) 50%,transparent 50.05%),linear-gradient(rgba(32,33,31,.045) 1px,transparent 1px);background-size:100% 100%,100% 88px;pointer-events:none}
+.splash.is-gone{opacity:0;visibility:hidden;pointer-events:none}
+.splash-top,.splash-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.splash-brand{font:500 13px 'DM Mono';letter-spacing:.16em}.splash-index{font:10px 'DM Mono';letter-spacing:.1em;color:#77766e}
+.splash-main{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:7vh 0;gap:clamp(34px,6vh,76px)}
+.splash-kicker{font:10px 'DM Mono';letter-spacing:.16em;color:var(--accent);margin-bottom:clamp(20px,4vh,42px)}
+.splash-title{font:500 clamp(64px,12.5vw,176px)/.82 'Cormorant Garamond',Georgia,serif;letter-spacing:-.065em;margin:0;max-width:1100px}
+.splash-title em{font-weight:500;color:var(--accent)}
+.founders-sign{display:inline-block;margin-top:0;padding:15px 20px;border:1px solid #bdb9ae;color:#5f6059;font:10px 'DM Mono';letter-spacing:.12em;transform:rotate(-1deg);background:rgba(255,255,255,.22);box-shadow:3px 3px 0 rgba(32,33,31,.07)}.splash-sub{font:11px 'DM Mono';letter-spacing:.1em;color:#77766e;margin-top:clamp(25px,5vh,54px)}
+.splash-enter{display:inline-flex;align-items:center;gap:46px;background:#20211f;color:#f7f6f2;border:1px solid #20211f;padding:19px 23px;font:600 11px 'Manrope';letter-spacing:.1em;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.splash-enter:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-2px)}
+.splash-enter span{font-size:17px;font-weight:400}
+.splash-bottom{font:9px 'DM Mono';letter-spacing:.1em;color:#77766e;border-top:1px solid #d5d2c9;padding-top:15px}
+body.splash-open{overflow:hidden}
+@media(max-width:650px){.splash{padding:28px 24px 22px}.splash-main{padding:5vh 0;gap:clamp(30px,5vh,52px)}.splash-title{font-size:clamp(58px,15vw,100px);line-height:.98}.founders-sign{padding:12px 13px;font-size:9px;letter-spacing:.08em}.splash-bottom{font-size:8px}.splash-index{display:none}.splash-enter{padding:15px 16px}}
+@media(prefers-reduced-motion:reduce){.splash{transition:none}.splash-enter{transition:none}}
+
+/* Refined editorial interface */
+:root{--paper:#f8f7f3;--ink:#242722;--muted:#77796f;--line:#e2e0d8;--accent:#765047}
+body{font-family:'Manrope',sans-serif;letter-spacing:-.012em}
+.wrap{width:min(1160px,86%)}
+.head{min-height:76px;padding:0 7%;background:rgba(248,247,243,.94);border-color:rgba(36,39,34,.09)}
+.brand{font-size:29px;letter-spacing:-.055em}
+.brand small{font-size:8px;letter-spacing:.2em}
+.nav{gap:clamp(16px,2.2vw,32px)}
+.nav a,.navcta{font-size:11px;letter-spacing:.015em;transition:color .2s}
+.hero{min-height:570px;padding:100px 0;gap:10%}
+.hero h1{font-size:clamp(70px,8vw,112px);line-height:.9;letter-spacing:-.055em;margin:30px 0 24px}
+.serif{font-style:italic}
+.eyebrow,.kicker,.meta,.foot{letter-spacing:.14em;font-size:9px}
+.intro{font-size:14px;line-height:1.95;max-width:430px}
+.cta{font-size:10px;letter-spacing:.12em;padding:13px 0}
+.mascot{border-left:1px solid var(--line);padding-left:6%;min-height:280px}
+.mascot img{width:min(100%,350px)}
+.ticker{background:#f0efe9;padding:17px 12px;font-size:9px;letter-spacing:.18em;color:#73756b}
+.section{padding:108px 0}
+.heading{font-size:clamp(48px,5.7vw,76px);line-height:.98;letter-spacing:-.045em;margin:27px 0}
+.desc{font-size:13px;line-height:2;color:#707168}
+.dark{background:#f2f1eb}
+.toolbar{border-color:var(--line);padding:22px 0;margin-top:42px}
+.filter{padding:10px 13px;font-size:10px;letter-spacing:.025em;transition:all .2s}
+.filter.active{background:#e8e5dc;border-color:#c9c4b8;color:var(--ink)}
+.search{font-family:'Manrope';font-size:11px;min-width:240px}
+.cards{border-top-color:#d8d6ce;margin-top:15px}
+.card{padding:25px 14px;grid-template-columns:150px minmax(0,1fr) 150px;column-gap:30px;transition:background .2s,padding .2s}
+.card:hover{background:rgba(255,255,255,.58);padding-left:20px;padding-right:20px}
+.card h3{font-size:25px;letter-spacing:-.025em}
+.card p{font-size:11px;line-height:1.9;color:#74756d}
+.card a,.card .pending{font-size:9px;letter-spacing:.09em}
+.detail{grid-template-columns:64px 1fr;gap:26px;padding:29px 0}
+.detail h3{font-size:29px}
+.detail p{font-size:12px;line-height:2;color:#707168}
+.directory{border-top:1px solid #d8d6ce;margin-top:42px}
+.dir{padding:23px 5px;border-color:#d8d6ce;transition:padding .2s,background .2s}
+.dir:hover{padding-left:12px;background:rgba(255,255,255,.45)}
+.dir b{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600}
+.dir p{color:#74756d;font-size:11px;line-height:1.8}
+.dir small{color:#8a897f;font-size:8px;letter-spacing:.12em}
+.people{gap:22px;border-top-color:#d8d6ce;margin-top:44px}
+.person{padding:25px 22px 28px;border:1px solid #e0ded6;background:rgba(255,255,255,.38);transition:transform .25s,background .25s}
+.person:hover{transform:translateY(-3px);background:rgba(255,255,255,.75)}
+.person .role{font-size:8px;letter-spacing:.16em}
+.person h3{font-size:36px;margin:17px 0 10px}
+.person p,.person ul{font-size:11px;line-height:1.95;color:#707168}
+.person .honours{border-color:#e4e1d9}
+.person .honours b{font-size:8px;letter-spacing:.15em}
+.person .photo-link{font-size:9px;letter-spacing:.1em;padding:13px 15px}
+.note{font-size:10px;line-height:1.9;color:#85857c;border-color:#dedcd4}
+.about{gap:14%}
+.about p{font-size:12px;line-height:2;color:#707168}
+.foot{padding:27px 7%;font-size:8px;letter-spacing:.13em}
+.splash{background:#f4f2ec}
+.splash-title{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:.88;letter-spacing:-.055em}
+.founders-sign{font-family:'DM Mono';letter-spacing:.15em}
+.splash-enter{font-family:'Manrope';letter-spacing:.13em}
+@media(max-width:760px){
+ .wrap{width:88%}.head{padding:17px 6%;min-height:0}.nav{gap:13px 18px}
+ .hero{padding:70px 0;min-height:0}.hero h1{font-size:clamp(64px,13vw,90px)}
+ .section{padding:76px 0}.heading{font-size:clamp(46px,10vw,62px)}
+ .mascot{padding:28px 0 0}.card{padding:20px 8px}.card:hover{padding-left:12px;padding-right:12px}
+ .people{gap:14px}.person{padding:22px 18px}
+ .detail{grid-template-columns:38px 1fr;gap:15px}
+}
+
+
+.partner-strip{background:#eeede7;border-top:1px solid #dedcd4;padding:54px 7%}
+.partner-inner{width:min(1160px,100%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.partner-label{font:9px 'DM Mono';letter-spacing:.17em;color:#85857c}
+.partner-inner h2{font:600 36px 'Cormorant Garamond',Georgia,serif;letter-spacing:-.025em;margin:10px 0 4px;color:var(--ink)}
+.partner-inner p{font:11px 'Manrope',sans-serif;color:#77796f;margin:0;line-height:1.8}
+.partner-button{display:inline-flex;align-items:center;gap:34px;padding:17px 20px;background:#242722;color:#f8f7f3;text-decoration:none;font:600 9px 'Manrope',sans-serif;letter-spacing:.13em;border:1px solid #242722;transition:background .2s,color .2s,transform .2s}
+.partner-button span{font-size:16px;font-weight:400}
+.partner-button:hover{background:transparent;color:#242722;transform:translateY(-2px)}
+@media(max-width:650px){.partner-strip{padding:38px 6%}.partner-inner{align-items:flex-start;flex-direction:column}.partner-inner h2{font-size:32px}}
+
+/* Accessibility and library usability refinements */
+.skip-link{position:fixed;top:10px;left:10px;z-index:100;padding:12px 16px;background:var(--ink);color:var(--paper);font:600 11px 'Manrope';text-decoration:none;transform:translateY(-160%);transition:transform .2s}
+.skip-link:focus{transform:translateY(0)}
+.search-label{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.filter:focus-visible,.search:focus-visible,.nav a:focus-visible,.cta:focus-visible,.partner-button:focus-visible,.splash-enter:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.filter{border-radius:2px}
+.result-count{font:9px 'DM Mono';letter-spacing:.1em;text-transform:uppercase;color:#85857c;margin:20px 0 8px}
+.cards:empty{border-top:0}
+
+.page-intro{padding:76px 0 30px}.page-intro h1{font:500 clamp(56px,7vw,88px)/.95 'Cormorant Garamond',Georgia,serif;letter-spacing:-.05em;margin:22px 0}.page-intro p{max-width:620px;color:#707168;font-size:13px;line-height:2}.page-intro .kicker{font:9px 'DM Mono';letter-spacing:.15em;color:#77796f}
+@media(max-width:760px){.page-intro{padding:54px 0 20px}}
+</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand" href="index.html">M.<small>MSOURCE</small></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">01 / THE RESOURCE LIBRARY</div><h1>Find your <em>next advantage.</em></h1><p>Browse by event or search for a specific skill. Working slide links are available now; outlined topics are mapped for future guides, not presented as finished resources.</p></section><section class="section dark" id="library"><div class="wrap"><div class="kicker">02 / THE RESOURCE LIBRARY</div><h2 class="heading">Find your<br><span class="serif">next advantage.</span></h2><p class="desc">Browse by event or search for a specific skill. Every item is labelled honestly: working slide links are available now; outlined topics are mapped for future guides, not presented as finished resources.</p><div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="all" aria-pressed="true">All</button><button class="filter" data-filter="debate" aria-pressed="false">Debate</button><button class="filter" data-filter="challenge" aria-pressed="false">Challenge</button><button class="filter" data-filter="writing" aria-pressed="false">Writing</button><button class="filter" data-filter="study" aria-pressed="false">Study</button></div><label class="search-label" for="search">Search resources</label><input class="search" id="search" type="search" placeholder="Search by topic or skill…" aria-label="Search resources"></div><p class="result-count" id="result-count" aria-live="polite"></p><div class="cards" id="cards"></div><p class="noresults" id="noresults" hidden>No resources match that search.</p><p class="note"><b>A note on availability.</b> The planning document contains more guide topics than finished slide decks. Items marked “outlined”, “planned” or “in development” are mapped for future work. Only the WSC overview, Team Debate and Study Techniques decks had direct slide URLs in the supplied plan.</p></div></section></main><section class="partner-strip" aria-label="Msource partner website"><div class="partner-inner"><div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div><a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">VISIT PARTNER WEBSITE <span>↗</span></a></div></section><footer class="foot"><span>MSOURCE</span><span>STUDY HARD. STUDY WITH M.</span><span>© 2026</span></footer><script>const items = [["debate","Basic overview to debating in WSC","Basic overview to debating in WSC","IN PLAN","Open introduction to debate slides","https://docs.google.com/presentation/d/1xzdN-MoMTIzXRgOrLOz_MGtsjvU1spFjSG1OSxXBEuE/edit?usp=drivesdk","DEBATE"],["debate","WSC scoring guidelines","Include the WSC scoring guidelines","IN PLAN","","","DEBATE"],["debate","WSC’s debate format","WSC’s debate format","IN PLAN","","","DEBATE"],["debate","Speaker roles","Speaker roles","IN PLAN","","","DEBATE"],["debate","Arguments","Arguments","IN PLAN","","","DEBATE"],["debate","Setup","Setup","IN PLAN","","","DEBATE"],["debate","Weighing","Weighing","IN PLAN","","","DEBATE"],["debate","Prep time","Prep time","IN PLAN","","","DEBATE"],["debate","Structure","Structure","IN PLAN","","","DEBATE"],["debate","Strategy","Strategy","IN PLAN","","","DEBATE"],["debate","Etiquette","Etiquette","IN PLAN","","","DEBATE"],["debate","Feedback","Feedback","IN PLAN","","","DEBATE"],["debate","Intros and conclusions","Intros and conclusions","IN PLAN","","","DEBATE"],["debate","Note taking","Note taking","IN PLAN","","","DEBATE"],["debate","Style","Style","IN PLAN","","","DEBATE"],["debate","Rebuttals","Rebuttals","IN PLAN","","","DEBATE"],["debate","Miscellaneous tips","Miscellaneous tips","IN PLAN","","","DEBATE"],["debate","Motion bank","Motion bank","IN PLAN","","","DEBATE"],["challenge","Articles","Articles","IN PLAN","","","CHALLENGE"],["challenge","Poems","Poems","IN PLAN","","","CHALLENGE"],["challenge","Music","Music","IN PLAN","","","CHALLENGE"],["challenge","Art","Art","IN PLAN","","","CHALLENGE"],["challenge","Terms","Terms","IN PLAN","","","CHALLENGE"],["challenge","Random quests","Random quests","IN PLAN","","","CHALLENGE"],["challenge","Challenge strategy","Challenge strategy","IN PLAN","","","CHALLENGE"],["writing","Formats of responses","Formats of responses","IN PLAN","","","WRITING"],["writing","General advice on what a good response should have","General advice on what a good response should have","IN PLAN","","","WRITING"],["writing","How to plan","How to plan","IN PLAN","","","WRITING"],["writing","Time breakdown","Time breakdown","IN PLAN","","","WRITING"],["study","Notetaking formats and tips","Notetaking formats and tips","IN PLAN","","","STUDY"],["study","Study techniques/methods","Study techniques/methods","SLIDES LINKED","Open study techniques slides","https://docs.google.com/presentation/d/12SADqLjPxaffvyNT8CtE2Zvp65j7r2S3DWeUx-qPe70/edit?usp=drivesdk","STUDY"],["study","What is WSC?","An overview of the programme for newcomers","SLIDES LINKED","Open WSC overview slides","https://docs.google.com/presentation/d/1dTgxGbCzM-TZJ53B9WsnZulN4_BzHt3ck26Clk5LmFw/edit?usp=drivesdk","WSC OVERVIEW"]];
+const cards=document.querySelector('#cards');
+function render(){
+ const filter=document.querySelector('.filter.active')?.dataset.filter||'all';
+ const q=document.querySelector('#search').value.trim().toLowerCase();
+ cards.innerHTML='';
+ let count=0;
+ items.forEach((it,i)=>{
+  if(filter!=='all'&&it[0]!==filter)return;
+  if(q&&!it.join(' ').toLowerCase().includes(q))return;
+  count++;
+  const el=document.createElement('article');el.className='card';
+  const meta=document.createElement('div');meta.className='meta';meta.innerHTML='<span>'+it[0].toUpperCase()+' / '+String(i+1).padStart(2,'0')+'</span><span class="status">'+it[3]+'</span>';
+  const h=document.createElement('h3');h.textContent=it[1];
+  const p=document.createElement('p');p.textContent=it[2];
+  const tags=document.createElement('div');tags.className='tags';tags.textContent=it[6];
+  el.append(meta,h,p,tags);
+  if(it[5]){const a=document.createElement('a');a.href=it[5];a.target='_blank';a.rel='noopener noreferrer';a.textContent=it[4]+' ↗';el.append(a)}
+  else{const pending=document.createElement('div');pending.className='pending';pending.textContent=it[3]==='REFERENCE ONLY'?'Current rubric to be checked':'No link listed in plan';el.append(pending)}
+  cards.append(el);
+ });
+ document.querySelector('#noresults').hidden=count!==0;
+ document.querySelector('#result-count').textContent='Showing '+count+' of '+items.length+' listed resources';
+}
+const filters=[...document.querySelectorAll('.filter')];
+filters.forEach(b=>{
+ const category=b.dataset.filter;
+ const count=category==='all'?items.length:items.filter(it=>it[0]===category).length;
+ b.textContent=(category==='all'?'All':category[0].toUpperCase()+category.slice(1))+' '+count;
+ if(count===0)b.hidden=true;
+ b.addEventListener('click',()=>{
+  filters.forEach(x=>{const active=x===b;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});
+  render();
+ });
+});
+document.querySelector('#search').addEventListener('input',render);render();
+</script></body></html>
