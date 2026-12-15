@@ -194,11 +194,22 @@ body{font-family:'Inter',Arial,sans-serif}
 .hero:after{background:radial-gradient(circle,rgba(210,216,220,.09),rgba(210,216,220,.025) 42%,transparent 70%)!important}
 .mascot{background:radial-gradient(circle at 50% 45%,#171b1e 0%,#080b0c 58%)!important}
 .mascot img{filter:drop-shadow(0 0 30px rgba(210,216,220,.10))!important}
+
+/* Shared Msource identity */
+.brand.logo-brand{display:flex;align-items:center;width:104px;min-width:104px;height:58px;overflow:hidden;text-decoration:none}
+.brand.logo-brand img,.history-logo{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.foot .footer-logo{display:block;width:142px;max-width:36vw;line-height:0}
+.foot .footer-logo img{display:block;width:100%;height:auto}
+.foot .footer-meta{display:flex;flex-direction:column;gap:6px;flex:1;min-width:220px}
+.foot .footer-meta span:first-child{letter-spacing:.12em}
+.foot .footer-company{font-size:10px;letter-spacing:.04em;color:inherit;opacity:.78}
+@media(max-width:620px){.brand.logo-brand{width:82px;min-width:82px;height:48px}.foot{align-items:flex-start}.foot .footer-logo{width:116px}.foot .footer-meta{min-width:170px}}
 </style><style>
 /* About page quieter typography */
 .eyebrow,.kicker,.page-intro .kicker,.partner-label,.person .role{display:none!important}
 .nav a,.cta,.filter,.search,.result-count,.card a,.card .pending,.status,.detail b,.dir small,.partner-button{font-family:'Inter',Arial,sans-serif;letter-spacing:.01em}
-</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand" href="index.html">M.<small>MSOURCE</small></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">04 / THE PEOPLE BEHIND MSOURCE</div><h1>Built by scholars. <em>For scholars.</em></h1></section><section class="section wrap" id="people">
+</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"><img src="assets/msource-logo.svg" alt="Msource, Study hard. Study with M."></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">04 / THE PEOPLE BEHIND MSOURCE</div><h1>Built by scholars. <em>For scholars.</em></h1></section><section class="section wrap" id="people">
 
 <div class="people">
 <article class="person">
@@ -222,4 +233,12 @@ body{font-family:'Inter',Arial,sans-serif}
 </article>
 </div>
 <p class="note">Achievements shown here are individual results recorded in the SJIIS history archive. Team awards are not included.</p>
-</section><section class="section wrap" id="about"><div class="about"><div><h2 class="heading">The people behind<br><span class="serif">the infrastructure.</span></h2></div><div><p>Msource is an independent World Scholar’s Cup resource platform and a resource partner to the SJIIS WSC Team. We build the infrastructure around preparation: organising knowledge, connecting resources and creating practical frameworks that help scholars develop skills, not just collect notes.</p><p><b>What we build</b><br>Daniel leads site development, administration and event-guide review. Nathanael and Jaden shape the resources and design direction. Together, the aim is a system that makes high-quality preparation easier to find, understand and use.</p></div></div></section></main><section class="partner-strip" aria-label="Msource partner website"><div class="partner-inner"><div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div><a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">VISIT PARTNER WEBSITE <span>↗</span></a></div></section><footer class="foot"><span>MSOURCE</span><span>STUDY HARD. STUDY WITH M.</span><span>© 2026</span></footer></body></html>
+</section><section class="section wrap" id="about"><div class="about"><div><h2 class="heading">The people behind<br><span class="serif">the infrastructure.</span></h2></div><div><p>Msource is an independent World Scholar’s Cup resource platform and a resource partner to the SJIIS WSC Team. We build the infrastructure around preparation: organising knowledge, connecting resources and creating practical frameworks that help scholars develop skills, not just collect notes.</p><p><b>What we build</b><br>Daniel leads site development, administration and event-guide review. Nathanael and Jaden shape the resources and design direction. Together, the aim is a system that makes high-quality preparation easier to find, understand and use.</p></div></div></section></main><section class="partner-strip" aria-label="Msource partner website"><div class="partner-inner"><div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div><a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">VISIT PARTNER WEBSITE <span>↗</span></a></div></section><footer class="foot">
+  <a class="footer-logo" href="index.html" aria-label="Msource home"><img src="assets/msource-logo.svg" alt="Msource"></a>
+  <div class="footer-meta">
+   <span>STUDY HARD. STUDY WITH M.</span>
+   <span class="footer-company">A Nathanael, Jaden &amp; Daniel company.</span>
+   <span class="footer-company">Solely owned by its founders.</span>
+  </div>
+  <span>© 2026</span>
+ </footer></body></html>
