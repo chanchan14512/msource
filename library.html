@@ -260,8 +260,12 @@ body{font-family:'Inter',Arial,sans-serif}
 @media(max-width:620px){.brand.logo-brand{width:82px;min-width:82px;height:48px}.foot{align-items:flex-start}.foot .footer-logo{width:116px}.foot .footer-meta{min-width:170px}}
 </style>
 <style>
-/* Preserve the original PDF logo while making its pale-grey artwork clearer at small sizes. */
-.brand.logo-brand img,.footer-logo img,.history-logo{filter:contrast(1.45) !important;}
+
+<style>
+/* Give the complete square Msource mark enough room to read clearly. */
+.brand.logo-brand{width:82px!important;min-width:82px!important;height:82px!important;overflow:visible!important}
+.brand.logo-brand img,.history-logo{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;filter:contrast(1.7) brightness(.94)!important}
+@media(max-width:620px){.brand.logo-brand{width:68px!important;min-width:68px!important;height:68px!important}}
 </style>
 </head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"><img src="assets/msource-logo.png" alt="Msource, Study hard. Study with M."></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History ↗</a></nav></header><main id="main-content">
 <section class="library-intro wrap">

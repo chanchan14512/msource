@@ -234,8 +234,12 @@ body.launch-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.msource-launch{transition:none}.msource-launch-close,.msource-launch-enter{transition:none}}
 </style>
 <style>
-/* Preserve the original PDF logo while making its pale-grey artwork clearer at small sizes. */
-.brand.logo-brand img,.footer-logo img,.history-logo{filter:contrast(1.45) !important;}
+
+<style>
+/* Give the complete square Msource mark enough room to read clearly. */
+.brand.logo-brand{width:82px!important;min-width:82px!important;height:82px!important;overflow:visible!important}
+.brand.logo-brand img,.history-logo{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;filter:contrast(1.7) brightness(.94)!important}
+@media(max-width:620px){.brand.logo-brand{width:68px!important;min-width:68px!important;height:68px!important}}
 </style>
 </head><body><div class="msource-launch" id="msource-launch" role="dialog" aria-modal="true" aria-label="Welcome to Msource">
 <div class="msource-launch-top"><span class="msource-launch-brand">MSOURCE.</span><button class="msource-launch-close" id="msource-launch-close" type="button" aria-label="Close welcome screen">×</button></div>
