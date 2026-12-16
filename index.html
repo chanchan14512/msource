@@ -195,16 +195,16 @@ body{font-family:'Inter',Arial,sans-serif}
 .mascot{background:radial-gradient(circle at 50% 45%,#171b1e 0%,#080b0c 58%)!important}
 .mascot img{filter:drop-shadow(0 0 30px rgba(210,216,220,.10))!important}
 
-/* Shared Msource identity */
-.brand.logo-brand{display:flex;align-items:center;width:104px;min-width:104px;height:58px;overflow:hidden;text-decoration:none}
-.brand.logo-brand img,.history-logo{display:block;width:100%;height:100%;object-fit:contain;object-position:left center}
+/* Shared Msource identity: show the supplied square logo as-is. */
+.brand.logo-brand{display:flex;align-items:center;justify-content:center;width:58px;min-width:58px;height:58px;overflow:visible;text-decoration:none}
+.brand.logo-brand img,.history-logo{display:block;width:58px;height:58px;object-fit:contain;object-position:center;filter:none}
 .foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .foot .footer-logo{display:block;width:142px;max-width:36vw;line-height:0}
-.foot .footer-logo img{display:block;width:100%;height:auto}
+.foot .footer-logo img{display:block;width:100%;height:auto;filter:none}
 .foot .footer-meta{display:flex;flex-direction:column;gap:6px;flex:1;min-width:220px}
 .foot .footer-meta span:first-child{letter-spacing:.12em}
 .foot .footer-company{font-size:10px;letter-spacing:.04em;color:inherit;opacity:.78}
-@media(max-width:620px){.brand.logo-brand{width:82px;min-width:82px;height:48px}.foot{align-items:flex-start}.foot .footer-logo{width:116px}.foot .footer-meta{min-width:170px}}
+@media(max-width:620px){.brand.logo-brand{width:48px;min-width:48px;height:48px}.brand.logo-brand img,.history-logo{width:48px;height:48px}.foot{align-items:flex-start}.foot .footer-logo{width:116px}.foot .footer-meta{min-width:170px}}
 </style><style>
 /* Msource: quiet, precise, infrastructure-led */
 body:before{display:none!important}
@@ -235,12 +235,6 @@ body.launch-open{overflow:hidden}
 </style>
 <style>
 
-<style>
-/* Give the complete square Msource mark enough room to read clearly. */
-.brand.logo-brand{width:82px!important;min-width:82px!important;height:82px!important;overflow:visible!important}
-.brand.logo-brand img,.history-logo{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;filter:contrast(1.7) brightness(.94)!important}
-@media(max-width:620px){.brand.logo-brand{width:68px!important;min-width:68px!important;height:68px!important}}
-</style>
 </head><body><div class="msource-launch" id="msource-launch" role="dialog" aria-modal="true" aria-label="Welcome to Msource">
 <div class="msource-launch-top"><span class="msource-launch-brand">MSOURCE.</span><button class="msource-launch-close" id="msource-launch-close" type="button" aria-label="Close welcome screen">×</button></div>
 <div class="msource-launch-main"><h1 class="msource-launch-title">THINK FURTHER.<br><span>GO FURTHER.</span></h1><p class="msource-launch-line">The thinking behind WSC.</p><button class="msource-launch-enter" id="msource-launch-enter" type="button">EXPLORE MSOURCE <span>↗</span></button></div>
