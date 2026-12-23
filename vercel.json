@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/aether",
+      "destination": "https://aether-chanchan8.vercel.app/aether"
+    },
+    {
+      "source": "/aether/:path*",
+      "destination": "https://aether-chanchan8.vercel.app/aether/:path*"
+    }
+  ]
+}
