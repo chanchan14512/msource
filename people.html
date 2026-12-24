@@ -217,7 +217,19 @@ body{font-family:'Inter',Arial,sans-serif}
 .about-aether-link{display:inline-block;margin-top:8px;padding:12px 15px;background:#e6e9eb;color:#080b0c!important;text-decoration:none;font:700 9px 'Inter',Arial,sans-serif;letter-spacing:.1em;border:1px solid #e6e9eb;transition:background .2s,color .2s}
 .about-aether-link:hover{background:transparent;color:#e6e9eb!important}
 @media(max-width:760px){.nav a.aether-nav-button{padding:9px 11px}}
-</style></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History </a><a class="aether-nav-button" href="/aether">Aether Resources</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">04 / THE PEOPLE BEHIND MSOURCE</div><h1>Built by scholars. <em>For scholars.</em></h1></section><section class="section wrap" id="people">
+</style><style>
+/* Unified Msource ecosystem footer */
+.foot{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:34px;flex-wrap:wrap;padding:30px clamp(22px,6vw,88px);margin-top:0;border-top:1px solid rgba(255,255,255,.14);background:#0b0e11;color:#dfe4e7;font:11px 'DM Mono',monospace;letter-spacing:.04em}
+.foot .footer-meta{display:flex;flex-direction:column;gap:7px;min-width:220px;flex:1}
+.foot .footer-meta>span:first-child{font-size:11px;letter-spacing:.14em;color:#f4f5f3}
+.foot .footer-company{font-size:10px;letter-spacing:.02em;color:#8d989e;opacity:1}
+.foot .footer-links{display:flex;align-items:center;justify-content:flex-end;gap:clamp(18px,3vw,38px);flex-wrap:wrap}
+.foot .footer-links a{color:#cbd2d5;text-decoration:none;font:600 10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;transition:color .2s ease}
+.foot .footer-links a:hover,.foot .footer-links a:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.foot .footer-year{color:#778188;white-space:nowrap;font-size:10px}
+@media(max-width:640px){.foot{align-items:flex-start;gap:22px;padding:26px 22px}.foot .footer-meta{min-width:100%;}.foot .footer-links{justify-content:flex-start;gap:20px}.foot .footer-year{margin-left:auto}}
+</style>
+</head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History </a><a class="aether-nav-button" href="/aether">Aether Resources</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">04 / THE PEOPLE BEHIND MSOURCE</div><h1>Built by scholars. <em>For scholars.</em></h1></section><section class="section wrap" id="people">
 
 <div class="people">
 <article class="person">
@@ -242,11 +254,15 @@ body{font-family:'Inter',Arial,sans-serif}
 </div>
 <p class="note">Achievements shown here are individual results recorded in the SJIIS history archive. Team awards are not included.</p>
 </section><section class="section wrap" id="about"><div class="about"><div><h2 class="heading">The people behind<br><span class="serif">the infrastructure.</span></h2></div><div><p>Msource is an independent World Scholar’s Cup resource platform and a resource partner to the SJIIS WSC Team. We build the infrastructure around preparation: organising knowledge, connecting resources and creating practical frameworks that help scholars develop skills, not just collect notes.</p><p><b>What we build</b><br>Daniel leads site development, administration and event-guide review. Nathanael and Jaden shape the resources and design direction. Together, the aim is a system that makes high-quality preparation easier to find, understand and use.</p><p><b>Where Aether fits</b><br>Aether Research is Msource’s dedicated research and resource library. Msource is the wider platform: it brings together preparation guides, event frameworks, community links and the wider WSC ecosystem. Aether sits within that ecosystem as the place for deeper knowledge, long-form research and focused subject resources. It has its own identity and experience, but it is part of the same Msource project.</p><p><a class="about-aether-link" href="/aether">EXPLORE AETHER RESEARCH ↗</a></p></div></div></section></main><section class="partner-strip" aria-label="Msource partner website"><div class="partner-inner"><div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div><a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">VISIT PARTNER WEBSITE <span></span></a></div></section><footer class="foot">
-  <a class="footer-logo" href="index.html" aria-label="Msource home"></a>
   <div class="footer-meta">
    <span>STUDY HARD. STUDY WITH M.</span>
    <span class="footer-company">A Nathanael, Jaden &amp; Daniel company.</span>
    <span class="footer-company">Solely owned by its founders.</span>
   </div>
-  <span> 2026</span>
+  <nav class="footer-links" aria-label="Msource network">
+   <a href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">Saints</a>
+   <a href="/aether">Aether Research</a>
+   <a href="index.html">Msource</a>
+  </nav>
+  <span class="footer-year">© 2026</span>
  </footer></body></html>
