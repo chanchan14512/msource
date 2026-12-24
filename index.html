@@ -274,17 +274,41 @@ body.launch-open{overflow:hidden}
 .msource-launch-enter{gap:30px;text-decoration:none}
 .msource-launch-enter span{font-size:16px}
 @media(max-width:600px){.msource-launch-kicker{font-size:8px;line-height:1.7}.msource-launch-description{font-size:12px;line-height:1.8}.msource-launch-continue{margin:18px 0 0;display:block}}
+</style><style>
+/* Compact Aether introduction panel */
+.msource-launch{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:22px;background:rgba(5,8,12,.72);backdrop-filter:blur(7px);color:#17191c;opacity:1;visibility:visible;transition:opacity .25s ease,visibility .25s ease}
+.msource-launch.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.msource-launch-card{position:relative;width:min(100%,620px);padding:clamp(28px,5vw,48px);background:#f5f4ef;border:1px solid rgba(255,255,255,.55);box-shadow:0 24px 90px rgba(0,0,0,.32)}
+.msource-launch-close{position:absolute;top:15px;right:15px;width:34px;height:34px;display:grid;place-items:center;border:1px solid #d6d5cf;border-radius:50%;background:transparent;color:#222;font:300 22px Arial;cursor:pointer}
+.msource-launch-close:hover{background:#e8e7e1}
+.msource-launch-logo{display:flex;align-items:center;gap:16px;margin:0 0 30px;max-width:410px}
+.msource-launch-logo img{display:block;width:94px;height:94px;object-fit:contain;flex:0 0 94px}
+.msource-launch-wordmark{display:flex;flex-direction:column;align-items:flex-start;color:#111;line-height:.88}
+.msource-launch-wordmark span{font:700 clamp(38px,7vw,54px)/.9 'Space Grotesk',Arial,sans-serif;letter-spacing:-.09em}
+.msource-launch-wordmark em{font:italic 500 clamp(26px,4.5vw,34px)/.95 Georgia,serif;letter-spacing:-.06em;margin-left:32px;margin-top:2px}
+.msource-launch-wordmark small{font:600 8px 'Inter',Arial,sans-serif;letter-spacing:.14em;margin-top:12px;margin-left:3px}
+.msource-launch-kicker{font:700 9px 'Inter',Arial,sans-serif;letter-spacing:.16em;color:#547db3;margin:0 0 12px}
+.msource-launch-description{max-width:490px;font:400 13px/1.85 'Inter',Arial,sans-serif;color:#4f5358;margin:0 0 25px}
+.msource-launch-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.msource-launch-enter{display:inline-flex;align-items:center;gap:24px;padding:14px 17px;background:#111820;color:#fff;border:1px solid #111820;text-decoration:none;font:700 9px 'Inter',Arial,sans-serif;letter-spacing:.1em;transition:background .2s,color .2s}
+.msource-launch-enter:hover{background:transparent;color:#111820}
+.msource-launch-enter span{font-size:15px}
+.msource-launch-continue{padding:12px 0;border:0;border-bottom:1px solid #c9c9c2;background:transparent;color:#555;font:600 9px 'Inter',Arial,sans-serif;letter-spacing:.06em;cursor:pointer}
+.msource-launch-continue:hover{color:#111;border-color:#111}
+body.launch-open{overflow:hidden}
+@media(max-width:520px){.msource-launch-card{padding:32px 24px 28px}.msource-launch-logo{gap:11px;margin-bottom:24px}.msource-launch-logo img{width:76px;height:76px;flex-basis:76px}.msource-launch-description{font-size:12px}.msource-launch-actions{gap:14px}.msource-launch-continue{margin-top:3px}}
+@media(prefers-reduced-motion:reduce){.msource-launch,.msource-launch-enter{transition:none}}
 </style></head><body><div class="msource-launch" id="msource-launch" role="dialog" aria-modal="true" aria-label="Introducing Aether Research">
-<div class="msource-launch-top"><a class="msource-launch-brand" href="index.html" aria-label="Msource home"></a><button class="msource-launch-close" id="msource-launch-close" type="button" aria-label="Close introduction">×</button></div>
-<div class="msource-launch-main">
-<p class="msource-launch-kicker">A NEW CHAPTER IN THE MSOURCE ECOSYSTEM</p>
-<h1 class="msource-launch-title">MEET<br><span>AETHER.</span></h1>
-<p class="msource-launch-line">A dedicated research and resource library, built by Msource.</p>
-<p class="msource-launch-description">Msource is the wider World Scholar’s Cup preparation platform. Aether Research is its focused knowledge library, bringing together deeper research, subject resources and materials to help scholars go beyond the basics.</p>
-<a class="msource-launch-enter" href="/aether">EXPLORE AETHER <span>↗</span></a>
-<button class="msource-launch-continue" id="msource-launch-enter" type="button">CONTINUE TO MSOURCE</button>
+<div class="msource-launch-card">
+<button class="msource-launch-close" id="msource-launch-close" type="button" aria-label="Close introduction">×</button>
+<div class="msource-launch-logo" aria-label="Aether Research, a Msource project">
+<img src="/aether/aether-mark.svg" alt="" />
+<div class="msource-launch-wordmark"><span>aether</span><em>research</em><small>A MSOURCE PROJECT</small></div>
 </div>
-<div class="msource-launch-bottom"><span>MSOURCE × AETHER RESEARCH</span><span>A MSOURCE PROJECT</span></div>
+<p class="msource-launch-kicker">INTRODUCING AETHER RESEARCH</p>
+<p class="msource-launch-description">Aether is Msource’s dedicated WSC research library, built for deeper subject knowledge, long-form notes and connections across the curriculum. Msource provides the wider preparation platform; Aether is where its academic research lives.</p>
+<div class="msource-launch-actions"><a class="msource-launch-enter" href="/aether">EXPLORE AETHER <span>↗</span></a><button class="msource-launch-continue" id="msource-launch-enter" type="button">Continue to Msource</button></div>
+</div>
 </div><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History </a><a class="aether-nav-button" href="/aether">Aether Resources</a></nav></header><main id="main-content"><section class="hero wrap" id="home"><div><h1>The infrastructure<br><span class="serif">for better preparation.</span></h1><p class="intro">The World Scholar’s Cup brings students together through four events: Scholar’s Challenge, Scholar’s Bowl, Collaborative Writing and Team Debate. Preparing for it means learning how to research unfamiliar topics, build and weigh arguments, rebut opposing points, take effective notes, write with purpose and speak clearly. Msource brings these skills together through WSC guides, debate resources and practical study materials.</p><a class="cta" href="library.html">EXPLORE THE SYSTEM </a></div><div class="mascot" aria-label="Msource logo"></div></section><div class="ticker">A World Scholar’s Cup preparation system, built around knowledge, critical thinking, communication and collaboration.</div><section class="section wrap"><h2 class="heading">The skills behind the Cup.</h2><p class="desc">The World Scholar’s Cup tests how students use what they know. Scholars need to understand the curriculum, interpret evidence, make connections and apply ideas under pressure. They also need event-specific techniques: preparing a debate case, weighing arguments, taking notes for rebuttal, planning a written response and working effectively with a team. Msource gives these skills a structure to practise and improve.</p><div class="details"><div class="detail"><b>01</b><div><h3>Think critically across subjects.</h3><p>Build the habit of questioning claims, comparing perspectives, interpreting evidence and connecting ideas across the WSC curriculum. These skills support the Scholar’s Challenge and Scholar’s Bowl, while giving scholars stronger material to use in debate and writing.</p></div></div><div class="detail"><b>02</b><div><h3>Communicate with purpose.</h3><p>Develop clear, persuasive writing and confident speaking. Learn to structure a case, weigh competing arguments, deliver an effective introduction and conclusion, take useful notes while listening, and respond directly through rebuttal. The debate resources cover techniques from the fundamentals to practical delivery.</p></div></div><div class="detail"><b>03</b><div><h3>Collaborate and create.</h3><p>Practise sharing ideas, listening carefully, building on teammates’ contributions and creating something stronger together. These skills run through Collaborative Writing, Scholar’s Bowl and Team Debate, and are supported by practical study methods and note-taking approaches.</p></div></div></div></section>
 <section class="section dark"><div class="wrap"><h2 class="heading">The infrastructure<br><span class="serif">behind the work.</span></h2><p class="desc">Strong preparation needs more than information. Msource provides the underlying system: organised resources, event frameworks, routes to further knowledge and a record of experience that scholars can build on.</p><div class="details"><div class="detail"><b>LIB</b><div><h3>Knowledge, indexed.</h3><p>A structured library that makes useful knowledge discoverable, organised and ready to use.</p></div></div><div class="detail"><b>MAP</b><div><h3>One route through four events.</h3><p>A framework for understanding each event, the skills it tests and the ways to prepare for it.</p></div></div><div class="detail"><b>NET</b><div><h3>A wider resource network.</h3><p>A wider network of trusted starting points, helping scholars find useful material beyond a single website.</p></div></div></div></div></section></main><section class="partner-strip" aria-label="Msource partner website"><div class="partner-inner"><div><span class="partner-label">OUR SCHOOL PARTNER</span><h2>Saints WSC Team</h2><p>Visit the SJIIS Saints WSC Team website.</p></div><a class="partner-button" href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">VISIT PARTNER WEBSITE <span></span></a></div></section><footer class="foot">
   <a class="footer-logo" href="index.html" aria-label="Msource home"></a>
@@ -303,11 +327,11 @@ body.launch-open{overflow:hidden}
   function closeLaunch(){
     overlay.classList.add('is-hidden');
     document.body.classList.remove('launch-open');
-    try{sessionStorage.setItem('msourceAetherIntroSeen','1')}catch(e){}
+    try{sessionStorage.setItem('msourceAetherIntroSeenV2','1')}catch(e){}
     window.setTimeout(function(){overlay.hidden=true},380);
   }
   var seen=false;
-  try{seen=sessionStorage.getItem('msourceAetherIntroSeen')==='1'}catch(e){}
+  try{seen=sessionStorage.getItem('msourceAetherIntroSeenV2')==='1'}catch(e){}
   if(seen){overlay.hidden=true;overlay.classList.add('is-hidden')}
   else{document.body.classList.add('launch-open')}
   closeButton.addEventListener('click',closeLaunch);
