@@ -21,7 +21,19 @@
 .about-aether-link{display:inline-block;margin-top:8px;padding:12px 15px;background:#e6e9eb;color:#080b0c!important;text-decoration:none;font:700 9px 'Inter',Arial,sans-serif;letter-spacing:.1em;border:1px solid #e6e9eb;transition:background .2s,color .2s}
 .about-aether-link:hover{background:transparent;color:#e6e9eb!important}
 @media(max-width:760px){.nav a.aether-nav-button{padding:9px 11px}}
-</style></head><body>
+</style><style>
+/* Unified Msource ecosystem footer */
+.foot{box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:34px;flex-wrap:wrap;padding:30px clamp(22px,6vw,88px);margin-top:0;border-top:1px solid rgba(255,255,255,.14);background:#0b0e11;color:#dfe4e7;font:11px 'DM Mono',monospace;letter-spacing:.04em}
+.foot .footer-meta{display:flex;flex-direction:column;gap:7px;min-width:220px;flex:1}
+.foot .footer-meta>span:first-child{font-size:11px;letter-spacing:.14em;color:#f4f5f3}
+.foot .footer-company{font-size:10px;letter-spacing:.02em;color:#8d989e;opacity:1}
+.foot .footer-links{display:flex;align-items:center;justify-content:flex-end;gap:clamp(18px,3vw,38px);flex-wrap:wrap}
+.foot .footer-links a{color:#cbd2d5;text-decoration:none;font:600 10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase;transition:color .2s ease}
+.foot .footer-links a:hover,.foot .footer-links a:focus-visible{color:#fff;text-decoration:underline;text-underline-offset:5px}
+.foot .footer-year{color:#778188;white-space:nowrap;font-size:10px}
+@media(max-width:640px){.foot{align-items:flex-start;gap:22px;padding:26px 22px}.foot .footer-meta{min-width:100%;}.foot .footer-links{justify-content:flex-start;gap:20px}.foot .footer-year{margin-left:auto}}
+</style>
+</head><body>
 <header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"></a><a class="back" href="index.html">← Back to Msource</a></header>
 <main class="wrap">
 <section class="hero"><div class="kicker">SJIIS WORLD SCHOLAR'S CUP / RESULTS ARCHIVE</div><h1>The full<br>results record.</h1><p>This archive follows the results recorded in the supplied WSC Website planning document. Entries are grouped by the event labels and years stated in that document. Where the source does not identify a year, the record is kept separately rather than assigned one.</p>
@@ -138,11 +150,15 @@
   <p class="note">Counts are based on individual award entries visible in the supplied source document. Similar or shortened names are kept separate where identity cannot be confirmed. This is a count of recorded award results, not a measure of overall ability.</p>
 </section>
 </main><footer class="foot">
-  <a class="footer-logo" href="index.html" aria-label="Msource home"></a>
   <div class="footer-meta">
    <span>STUDY HARD. STUDY WITH M.</span>
    <span class="footer-company">A Nathanael, Jaden &amp; Daniel company.</span>
    <span class="footer-company">Solely owned by its founders.</span>
   </div>
-  <span> 2026</span>
+  <nav class="footer-links" aria-label="Msource network">
+   <a href="https://saints-wsc-team.lovable.app" target="_blank" rel="noopener noreferrer">Saints</a>
+   <a href="/aether">Aether Research</a>
+   <a href="index.html">Msource</a>
+  </nav>
+  <span class="footer-year">© 2026</span>
  </footer></body></html>
