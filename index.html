@@ -282,7 +282,7 @@ body.launch-open{overflow:hidden}
 .msource-launch-close{position:absolute;top:15px;right:15px;width:34px;height:34px;display:grid;place-items:center;border:1px solid #d6d5cf;border-radius:50%;background:transparent;color:#222;font:300 22px Arial;cursor:pointer}
 .msource-launch-close:hover{background:#e8e7e1}
 .msource-launch-logo{display:flex;align-items:center;gap:16px;margin:0 0 30px;max-width:410px}
-.msource-launch-logo img{display:block;width:94px;height:94px;object-fit:contain;flex:0 0 94px}
+.msource-launch-mark{display:block;width:94px;height:94px;flex:0 0 94px;overflow:visible}
 .msource-launch-wordmark{display:flex;flex-direction:column;align-items:flex-start;color:#111;line-height:.88}
 .msource-launch-wordmark span{font:700 clamp(38px,7vw,54px)/.9 'Space Grotesk',Arial,sans-serif;letter-spacing:-.09em}
 .msource-launch-wordmark em{font:italic 500 clamp(26px,4.5vw,34px)/.95 Georgia,serif;letter-spacing:-.06em;margin-left:32px;margin-top:2px}
@@ -296,13 +296,40 @@ body.launch-open{overflow:hidden}
 .msource-launch-continue{padding:12px 0;border:0;border-bottom:1px solid #c9c9c2;background:transparent;color:#555;font:600 9px 'Inter',Arial,sans-serif;letter-spacing:.06em;cursor:pointer}
 .msource-launch-continue:hover{color:#111;border-color:#111}
 body.launch-open{overflow:hidden}
-@media(max-width:520px){.msource-launch-card{padding:32px 24px 28px}.msource-launch-logo{gap:11px;margin-bottom:24px}.msource-launch-logo img{width:76px;height:76px;flex-basis:76px}.msource-launch-description{font-size:12px}.msource-launch-actions{gap:14px}.msource-launch-continue{margin-top:3px}}
+@media(max-width:520px){.msource-launch-card{padding:32px 24px 28px}.msource-launch-logo{gap:11px;margin-bottom:24px}.msource-launch-mark{width:76px;height:76px;flex-basis:76px}.msource-launch-description{font-size:12px}.msource-launch-actions{gap:14px}.msource-launch-continue{margin-top:3px}}
 @media(prefers-reduced-motion:reduce){.msource-launch,.msource-launch-enter{transition:none}}
 </style></head><body><div class="msource-launch" id="msource-launch" role="dialog" aria-modal="true" aria-label="Introducing Aether Research">
 <div class="msource-launch-card">
 <button class="msource-launch-close" id="msource-launch-close" type="button" aria-label="Close introduction">×</button>
 <div class="msource-launch-logo" aria-label="Aether Research, a Msource project">
-<img src="/aether/aether-mark.svg" alt="" />
+<svg class="msource-launch-mark" role="img" aria-label="Aether Research symbol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <defs>
+    <pattern id="dots" width="5.5" height="5.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.7" cy="1.7" r="1.05" fill="#78A7E8"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset="0" stop-color="#78A7E8" stop-opacity=".95"/>
+      <stop offset=".68" stop-color="#78A7E8" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#78A7E8" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="soft">
+      <circle cx="210" cy="210" r="204" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <circle cx="210" cy="210" r="204" fill="url(#dots)" mask="url(#soft)"/>
+  <g fill="none" stroke="#78A7E8" opacity=".78">
+    <circle cx="210" cy="210" r="28" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="40" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="52" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="64" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="76" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="88" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="100" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="112" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="124" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="136" stroke-width="1.5"/>
+  </g>
+</svg>
 <div class="msource-launch-wordmark"><span>aether</span><em>research</em><small>A MSOURCE PROJECT</small></div>
 </div>
 <p class="msource-launch-kicker">INTRODUCING AETHER RESEARCH</p>
