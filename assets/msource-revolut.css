@@ -169,3 +169,12 @@ body:has(.stats) .note{font:400 11px/1.8 Manrope,Inter,Arial,sans-serif;color:#7
  .footer-aether-logo img{width:34px;height:34px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Partner network footer: Saints, Msource and Aether */
+.footer-brand-pair{display:flex;align-items:center;gap:clamp(18px,2.8vw,42px);flex-wrap:wrap;flex:0 1 auto;max-width:100%}
+.foot .footer-logo{width:118px;max-width:22vw;flex:0 0 auto}
+.foot .footer-aether-logo{display:flex;align-items:center;justify-content:center;width:170px;max-width:24vw;flex:0 0 auto}
+.foot .footer-aether-logo img{display:block;width:100%;height:auto;max-height:112px;object-fit:contain}
+.footer-saints-logo{display:flex;align-items:center;justify-content:center;width:245px;max-width:30vw;flex:0 1 auto}
+.footer-saints-logo img{display:block;width:100%;height:auto;max-height:100px;object-fit:contain}
+@media(max-width:760px){.footer-brand-pair{width:100%;justify-content:flex-start;gap:20px}.foot .footer-logo{width:90px;max-width:22vw}.foot .footer-aether-logo{width:132px;max-width:32vw}.footer-saints-logo{width:180px;max-width:42vw}.footer-brand-pair img{max-height:74px}}
