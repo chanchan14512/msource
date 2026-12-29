@@ -178,3 +178,6 @@ body:has(.stats) .note{font:400 11px/1.8 Manrope,Inter,Arial,sans-serif;color:#7
 .footer-saints-logo{display:flex;align-items:center;justify-content:center;width:245px;max-width:30vw;flex:0 1 auto}
 .footer-saints-logo img{display:block;width:100%;height:auto;max-height:100px;object-fit:contain}
 @media(max-width:760px){.footer-brand-pair{width:100%;justify-content:flex-start;gap:20px}.foot .footer-logo{width:90px;max-width:22vw}.foot .footer-aether-logo{width:132px;max-width:32vw}.footer-saints-logo{width:180px;max-width:42vw}.footer-brand-pair img{max-height:74px}}
+
+.msource-launch-full-logo{display:block;width:min(420px,76vw);height:auto;max-height:250px;object-fit:contain;margin:0 auto}
+@media(max-width:620px){.msource-launch-full-logo{width:min(310px,76vw);max-height:190px}}
