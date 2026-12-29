@@ -181,3 +181,24 @@ body:has(.stats) .note{font:400 11px/1.8 Manrope,Inter,Arial,sans-serif;color:#7
 
 .msource-launch-full-logo{display:block;width:min(420px,76vw);height:auto;max-height:250px;object-fit:contain;margin:0 auto}
 @media(max-width:620px){.msource-launch-full-logo{width:min(310px,76vw);max-height:190px}}
+
+/* Homepage partnerships and network */
+.network-section{padding:clamp(82px,10vw,136px) clamp(6%,calc((100vw - 1200px)/2),12%);background:#f0f2f6}
+.network-section-head{max-width:780px;margin:0 auto clamp(44px,6vw,76px)}
+.network-eyebrow,.network-feature-label{font:700 9px Manrope,Inter,Arial,sans-serif;letter-spacing:.16em;color:#6874c9}
+.network-section-head h2{font:600 clamp(46px,6.8vw,82px)/.98 Manrope,Inter,Arial,sans-serif;letter-spacing:-.075em;color:#171b22;margin:22px 0}
+.network-section-head h2 em{font:inherit;font-style:normal;color:var(--accent)}
+.network-section-head>p{max-width:640px;font:400 14px/1.9 Manrope,Inter,Arial,sans-serif;color:#68717d}
+.network-feature{display:grid;grid-template-columns:minmax(220px,.78fr) minmax(0,1.22fr);align-items:center;gap:clamp(32px,6vw,84px);max-width:1200px;margin:0 auto;padding:clamp(32px,5vw,62px) 0;border-top:1px solid #d8dde6}
+.network-feature:last-child{border-bottom:1px solid #d8dde6}
+.network-feature-logo{display:flex;align-items:center;justify-content:center;min-height:160px;padding:16px}
+.network-feature-logo a{display:flex;width:100%;align-items:center;justify-content:center}
+.network-feature-logo img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain}
+.network-school .network-feature-logo img{max-width:430px}
+.network-aether .network-feature-logo img{max-width:390px}
+.network-feature-copy h3{font:600 clamp(28px,3.3vw,42px)/1.1 Manrope,Inter,Arial,sans-serif;letter-spacing:-.055em;color:#171b22;margin:15px 0}
+.network-feature-copy p{max-width:700px;font:400 13px/1.95 Manrope,Inter,Arial,sans-serif;color:#65707e}
+.network-text-link{display:inline-flex;align-items:center;gap:18px;margin-top:18px;color:#2737b5;text-decoration:none;font:700 9px Manrope,Inter,Arial,sans-serif;letter-spacing:.1em}
+.network-text-link:hover{color:#171b22}
+.network-text-link span{font-size:14px}
+@media(max-width:760px){.network-section{padding:72px 6%}.network-feature{grid-template-columns:1fr;gap:20px;padding:32px 0}.network-feature-logo{min-height:100px;padding:8px}.network-feature-logo img{max-height:130px}.network-feature-copy h3{font-size:30px}}
