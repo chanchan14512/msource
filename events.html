@@ -237,6 +237,30 @@ body{font-family:'Inter',Arial,sans-serif}
 .footer-aether-logo:hover{opacity:.78}
 @media(max-width:640px){.footer-brand-pair{gap:12px}.foot .footer-logo{width:92px}.footer-aether-logo img{width:38px;height:38px}.footer-aether-logo b{font-size:21px}.footer-aether-logo i{font-size:11px}}
 
+
+/* Msource motion system */
+:root{--motion-ease:cubic-bezier(.22,.68,0,1)}
+html{scroll-behavior:smooth}
+body{animation:ms-page-in .65s var(--motion-ease) both}
+@keyframes ms-page-in{from{opacity:0}to{opacity:1}}
+.ms-progress{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--accent,#7d3028);z-index:1000;pointer-events:none;transition:width .08s linear}
+.ms-reveal{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease);will-change:opacity,transform}
+.ms-reveal.ms-visible{opacity:1;transform:translate3d(0,0,0)}
+.ms-reveal-left{transform:translate3d(-22px,0,0)}
+.ms-reveal-left.ms-visible{transform:translate3d(0,0,0)}
+.ms-reveal-scale{transform:translate3d(0,14px,0) scale(.985)}
+.ms-reveal-scale.ms-visible{transform:translate3d(0,0,0) scale(1)}
+.ms-stagger>*{transition-delay:var(--ms-delay,0ms)}
+.nav a,.cta,.navcta,.jump a,.resource-action,.foot a,.card,.stat,.resource-row{transition:color .25s ease,background-color .3s ease,border-color .3s ease,transform .35s var(--motion-ease),box-shadow .35s ease}
+.nav a:hover,.jump a:hover{transform:translateY(-2px)}
+.cta:hover,.navcta:hover{letter-spacing:.035em}
+.card:hover,.resource-row:hover,.stat:hover{transform:translateY(-4px)}
+.ms-page-leaving{opacity:0;transform:translateY(5px);transition:opacity .22s ease,transform .22s ease}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .ms-reveal{opacity:1!important;transform:none!important}
+}
+
 </style>
 <link rel="stylesheet" href="assets/msource-revolut.css"></head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"><img src="assets/msource-logo-2026.png" alt="Msource"></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History </a><a class="aether-nav-button" href="/aether">Aether Resources</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">02 / UNDERSTANDING THE COMPETITION</div><h1>Four events. <em>Four ways to think.</em></h1><p>Understand the format of each World Scholar’s Cup event, then explore the skills each one rewards.</p></section><section class="section wrap" id="events"><div class="kicker">THE COMPETITION / FOUR FORMATS</div><div class="details">
 <div class="detail"><b>01</b><div><h3>Scholars Challenge</h3><p>An individual multiple-choice event covering the annual curriculum. The planning notes describe 120 questions with five options each, 60 minutes at regionals and 75 minutes at globals and the TOC. They also describe fractional scoring when multiple answers are selected. Confirm current tournament rules before competing.</p></div></div>
@@ -259,4 +283,36 @@ body{font-family:'Inter',Arial,sans-serif}
    <a href="index.html">Msource</a>
   </nav>
   <span class="footer-year">© 2026</span>
- </footer></body></html>
+ </footer>
+<script>
+(function(){
+ if(window.__msourceMotionReady)return;window.__msourceMotionReady=true;
+ var progress=document.createElement('div');progress.className='ms-progress';progress.setAttribute('aria-hidden','true');document.body.appendChild(progress);
+ function updateProgress(){var max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?Math.min(100,window.scrollY/max*100):0)+'%'}
+ updateProgress();window.addEventListener('scroll',updateProgress,{passive:true});window.addEventListener('resize',updateProgress);
+ var candidates=document.querySelectorAll('.hero,main>section,.section,.stat,.card,.resource-row,.event-card,.timeline-item,.year-block,.person-card,.feature-card,.panel,.jump');
+ var revealItems=[];
+ candidates.forEach(function(el){
+  if(el.closest('.foot')||el.classList.contains('ms-reveal'))return;
+  if(el.querySelector('.ms-reveal'))return;
+  el.classList.add('ms-reveal');revealItems.push(el);
+ });
+ document.querySelectorAll('.hero').forEach(function(hero){hero.classList.add('ms-reveal-scale')});
+ var groups=new Map();
+ revealItems.forEach(function(el){var parent=el.parentElement;if(!groups.has(parent))groups.set(parent,[]);groups.get(parent).push(el)});
+ groups.forEach(function(items){if(items.length>1)items.forEach(function(el,i){el.style.setProperty('--ms-delay',Math.min(i*75,375)+'ms')})});
+ if('IntersectionObserver'in window){
+  var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('ms-visible');observer.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+  revealItems.forEach(function(el){observer.observe(el)});
+ }else revealItems.forEach(function(el){el.classList.add('ms-visible')});
+ document.addEventListener('click',function(event){
+  var link=event.target.closest('a[href]');if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  var href=link.getAttribute('href');if(!href||href.charAt(0)==='#'||link.target==='_blank'||link.hasAttribute('download'))return;
+  var url;try{url=new URL(href,location.href)}catch(e){return}
+  if(url.origin!==location.origin||url.pathname===location.pathname)return;
+  document.body.classList.add('ms-page-leaving');
+ });
+})();
+</script>
+
+</body></html>
