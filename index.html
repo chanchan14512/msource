@@ -323,6 +323,30 @@ body.launch-open{overflow:hidden}
 .footer-aether-logo:hover{opacity:.78}
 @media(max-width:640px){.footer-brand-pair{gap:12px}.foot .footer-logo{width:92px}.footer-aether-logo img{width:38px;height:38px}.footer-aether-logo b{font-size:21px}.footer-aether-logo i{font-size:11px}}
 .hero{grid-template-columns:minmax(0,1fr)!important;gap:0!important}.hero>div:first-child{max-width:none!important;width:100%}.hero-heading-brand{display:flex;align-items:center;justify-content:space-between;gap:clamp(28px,5vw,72px);width:100%;margin-bottom:24px}.hero-heading-brand h1{margin:0;flex:1 1 auto;min-width:0;max-width:850px}.hero-heading-brand>img{width:clamp(190px,20vw,250px);height:clamp(190px,20vw,250px);object-fit:contain;flex:0 0 auto;margin-left:auto}@media(max-width:760px){.hero-heading-brand{gap:22px}.hero-heading-brand h1{font-size:clamp(52px,9vw,76px)}.hero-heading-brand>img{width:clamp(132px,25vw,168px);height:clamp(132px,25vw,168px)}}@media(max-width:430px){.hero-heading-brand{gap:12px}.hero-heading-brand h1{font-size:clamp(39px,10vw,52px)}.hero-heading-brand>img{width:104px;height:104px}}
+
+/* Msource motion system */
+:root{--motion-ease:cubic-bezier(.22,.68,0,1)}
+html{scroll-behavior:smooth}
+body{animation:ms-page-in .65s var(--motion-ease) both}
+@keyframes ms-page-in{from{opacity:0}to{opacity:1}}
+.ms-progress{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--accent,#7d3028);z-index:1000;pointer-events:none;transition:width .08s linear}
+.ms-reveal{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease);will-change:opacity,transform}
+.ms-reveal.ms-visible{opacity:1;transform:translate3d(0,0,0)}
+.ms-reveal-left{transform:translate3d(-22px,0,0)}
+.ms-reveal-left.ms-visible{transform:translate3d(0,0,0)}
+.ms-reveal-scale{transform:translate3d(0,14px,0) scale(.985)}
+.ms-reveal-scale.ms-visible{transform:translate3d(0,0,0) scale(1)}
+.ms-stagger>*{transition-delay:var(--ms-delay,0ms)}
+.nav a,.cta,.navcta,.jump a,.resource-action,.foot a,.card,.stat,.resource-row{transition:color .25s ease,background-color .3s ease,border-color .3s ease,transform .35s var(--motion-ease),box-shadow .35s ease}
+.nav a:hover,.jump a:hover{transform:translateY(-2px)}
+.cta:hover,.navcta:hover{letter-spacing:.035em}
+.card:hover,.resource-row:hover,.stat:hover{transform:translateY(-4px)}
+.ms-page-leaving{opacity:0;transform:translateY(5px);transition:opacity .22s ease,transform .22s ease}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .ms-reveal{opacity:1!important;transform:none!important}
+}
+
 </style>
 <link rel="stylesheet" href="assets/msource-revolut.css"></head><body><div class="msource-launch" id="msource-launch" role="dialog" aria-modal="true" aria-label="Introducing Aether Research">
 <div class="msource-launch-card">
@@ -396,4 +420,36 @@ body.launch-open{overflow:hidden}
   overlay.addEventListener('click',function(event){if(event.target===overlay)closeLaunch()});
   document.addEventListener('keydown',function(event){if(event.key==='Escape'&&!overlay.hidden)closeLaunch()});
 })();
-</script></body></html>
+</script>
+<script>
+(function(){
+ if(window.__msourceMotionReady)return;window.__msourceMotionReady=true;
+ var progress=document.createElement('div');progress.className='ms-progress';progress.setAttribute('aria-hidden','true');document.body.appendChild(progress);
+ function updateProgress(){var max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?Math.min(100,window.scrollY/max*100):0)+'%'}
+ updateProgress();window.addEventListener('scroll',updateProgress,{passive:true});window.addEventListener('resize',updateProgress);
+ var candidates=document.querySelectorAll('.hero,main>section,.section,.stat,.card,.resource-row,.event-card,.timeline-item,.year-block,.person-card,.feature-card,.panel,.jump');
+ var revealItems=[];
+ candidates.forEach(function(el){
+  if(el.closest('.foot')||el.classList.contains('ms-reveal'))return;
+  if(el.querySelector('.ms-reveal'))return;
+  el.classList.add('ms-reveal');revealItems.push(el);
+ });
+ document.querySelectorAll('.hero').forEach(function(hero){hero.classList.add('ms-reveal-scale')});
+ var groups=new Map();
+ revealItems.forEach(function(el){var parent=el.parentElement;if(!groups.has(parent))groups.set(parent,[]);groups.get(parent).push(el)});
+ groups.forEach(function(items){if(items.length>1)items.forEach(function(el,i){el.style.setProperty('--ms-delay',Math.min(i*75,375)+'ms')})});
+ if('IntersectionObserver'in window){
+  var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('ms-visible');observer.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -35px 0px'});
+  revealItems.forEach(function(el){observer.observe(el)});
+ }else revealItems.forEach(function(el){el.classList.add('ms-visible')});
+ document.addEventListener('click',function(event){
+  var link=event.target.closest('a[href]');if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  var href=link.getAttribute('href');if(!href||href.charAt(0)==='#'||link.target==='_blank'||link.hasAttribute('download'))return;
+  var url;try{url=new URL(href,location.href)}catch(e){return}
+  if(url.origin!==location.origin||url.pathname===location.pathname)return;
+  document.body.classList.add('ms-page-leaving');
+ });
+})();
+</script>
+
+</body></html>
