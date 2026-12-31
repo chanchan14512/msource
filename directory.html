@@ -303,17 +303,18 @@ body{animation:ms-page-in .65s var(--motion-ease) both}
 </style>
 <link rel="stylesheet" href="assets/msource-revolut.css">
 <style>
-/* Electric-purple Saints partner orbit */
-.footer-orbit{flex:0 0 100%;display:flex;justify-content:center;align-items:center;padding:26px 0 8px;overflow:visible}
-.footer-orbit svg{display:block;width:clamp(112px,13vw,148px);height:auto;overflow:visible}
-.footer-orbit .orbit-track{fill:none;stroke:rgba(168,85,247,.24);stroke-width:.8;stroke-dasharray:2 4}
-.footer-orbit .orbit-core{fill:rgba(139,92,246,.055);stroke:rgba(168,85,247,.52);stroke-width:.8}
-.footer-orbit .orbit-rotor{transform-origin:60px 60px;animation:saintsPartnerOrbit 22s linear infinite}
-.footer-orbit text{fill:#b47aff;font-family:'Arial Narrow','Roboto Condensed','Inter',sans-serif;font-size:7.1px;font-weight:800;letter-spacing:1.05px}
-.footer-orbit .orbit-centre{fill:#e8d8ff;font-family:'Arial Narrow','Roboto Condensed','Inter',sans-serif;font-size:9px;font-weight:900;letter-spacing:1.5px}
-.footer-orbit .orbit-centre-small{fill:#b47aff;font-size:5.2px;letter-spacing:1.15px}
-@keyframes saintsPartnerOrbit{to{transform:rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){.footer-orbit .orbit-rotor{animation:none}}
+/* Electric-purple horizontal Saints partner marquee */
+.footer-partner-marquee{flex:0 0 100%;width:100%;overflow:hidden;position:relative;margin:24px 0 8px;padding:15px 0;border-top:1px solid rgba(168,85,247,.28);border-bottom:1px solid rgba(168,85,247,.28);background:linear-gradient(90deg,rgba(139,92,246,.035),rgba(168,85,247,.11),rgba(139,92,246,.035));}
+.footer-partner-marquee:before,.footer-partner-marquee:after{content:"";position:absolute;z-index:2;top:0;bottom:0;width:8%;pointer-events:none}
+.footer-partner-marquee:before{left:0;background:linear-gradient(90deg,#080a0c,transparent)}
+.footer-partner-marquee:after{right:0;background:linear-gradient(270deg,#080a0c,transparent)}
+.partner-marquee-track{display:flex;align-items:center;gap:34px;width:max-content;white-space:nowrap;animation:saintsPartnerMarquee 28s linear infinite}
+.partner-marquee-track span{font-family:Impact,'Arial Narrow','Roboto Condensed',sans-serif;font-size:clamp(15px,2vw,21px);font-weight:900;letter-spacing:.105em;line-height:1;text-transform:uppercase;color:#b77aff;text-shadow:0 0 18px rgba(168,85,247,.24)}
+.partner-marquee-track i{font-style:normal;color:#e0c2ff;font-size:14px}
+.footer-partner-marquee:hover .partner-marquee-track{animation-play-state:paused}
+@keyframes saintsPartnerMarquee{to{transform:translateX(-50%)}}
+@media(max-width:620px){.footer-partner-marquee{margin-top:18px;padding:13px 0}.partner-marquee-track{gap:24px;animation-duration:22s}}
+@media(prefers-reduced-motion:reduce){.partner-marquee-track{animation:none;transform:none;justify-content:center;white-space:normal;text-align:center;flex-wrap:wrap;padding:0 16px}}
 </style>
 </head><body><a class="skip-link" href="#main-content">Skip to content</a><header class="head"><a class="brand logo-brand" href="index.html" aria-label="Msource home"><img src="assets/msource-logo-2026.png" alt="Msource"></a><nav class="nav"><a href="index.html">Home</a><a href="library.html">Library</a><a href="events.html">The four events</a><a href="directory.html">Directory</a><a href="people.html">People & About</a><a href="history.html">SJIIS History </a><a class="aether-nav-button" href="/aether">Aether Resources</a></nav></header><main id="main-content"><section class="page-intro wrap"><div class="kicker">03 / THE WIDER WSC COMMUNITY</div><h1>Good resources <em>travel further.</em></h1><p>A discovery list of community-made WSC resources identified in the Msource planning document. These are not endorsements or verified live links.</p></section><section class="section dark" id="directory"><div class="wrap"><div class="kicker">THE NETWORK / DISCOVERY INDEX</div><div class="directory">
 <div class="dir"><div><b>IGNITION</b><p>Guides, event explainers, quizzes, mock-practice ideas, writing topics and debate resources.</p></div><small>LINK TO VERIFY</small></div>
@@ -338,15 +339,13 @@ body{animation:ms-page-in .65s var(--motion-ease) both}
    <a href="/aether">Aether Research</a>
    <a href="index.html">Msource</a>
   </nav>
-  <div class="footer-orbit" aria-label="Official partner of the SJIIS Saints WSC Team">
-   <svg viewBox="0 0 120 120" role="img" aria-hidden="true">
-    <defs><path id="partner-orbit-path-1" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
-    <circle class="orbit-track" cx="60" cy="60" r="49"/>
-    <circle class="orbit-core" cx="60" cy="60" r="32"/>
-    <g class="orbit-rotor"><text><textPath href="#partner-orbit-path-1" textLength="270" lengthAdjust="spacingAndGlyphs">OFFICIAL PARTNER OF THE SJIIS SAINTS WSC TEAM • OFFICIAL PARTNER OF THE SJIIS SAINTS WSC TEAM •</textPath></text></g>
-    <text class="orbit-centre" x="60" y="57" text-anchor="middle">SJIIS</text>
-    <text class="orbit-centre orbit-centre-small" x="60" y="69" text-anchor="middle">SAINTS WSC</text>
-   </svg>
+  <div class="footer-partner-marquee" aria-label="Official partner of the SJIIS Saints WSC Team">
+   <div class="partner-marquee-track">
+    <span>OFFICIAL PARTNER OF THE SJIIS SAINTS WSC TEAM</span><i>✦</i>
+    <span>OFFICIAL PARTNER OF THE SJIIS SAINTS WSC TEAM</span><i>✦</i>
+    <span>OFFICIAL PARTNER OF THE SJIIS SAINTS WSC TEAM</span><i>✦</i>
+    <span>OFFICIAL PARTNER OF THE SJIIS SAINTS WSC TEAM</span><i>✦</i>
+   </div>
   </div>
   <span class="footer-year">© 2026</span>
  </footer>
